@@ -232,6 +232,24 @@
   .lb-track img{max-width:100%;max-height:100%;object-fit:contain}
   .lb .arrow{display:flex;background:rgba(255,255,255,.14);color:#fff}
 
+  /* around (주변 환경) */
+  #around{background:var(--paper)}
+  .around-walk{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:14px;font-weight:700;color:var(--ink-2);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 14px;line-height:1.35}
+  .around-walk svg{width:16px;height:16px;color:var(--wood);flex:none}
+  .ar-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:24px}
+  .ar-grid button{display:block;width:100%;border:0;padding:0;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:#ebe5dc;cursor:zoom-in}
+  .ar-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .ar-grid button:hover img{transform:scale(1.04)}
+
+  /* reviews (입실자 후기) */
+  .review-card{display:grid;gap:18px;margin-top:24px;background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:26px 22px;box-shadow:var(--shadow);align-items:center}
+  .review-ic{width:54px;height:54px;border-radius:16px;background:var(--bg);color:var(--wood-d);display:flex;align-items:center;justify-content:center}
+  .review-ic svg{width:28px;height:28px}
+  .review-body h3{font-size:clamp(18px,3.4vw,22px);font-weight:800;letter-spacing:-.02em;line-height:1.3}
+  .review-body p{color:var(--ink-2);font-size:15px;margin:8px 0 18px}
+  .review-body .btn{display:inline-flex;white-space:normal;text-align:center;height:auto;min-height:52px;padding:12px 22px;line-height:1.35}
+  .review-body .btn svg{width:18px;height:18px;flex:none}
+
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
   .reveal.in{opacity:1;transform:none}
 
@@ -257,6 +275,11 @@
     .hero-img img{object-position:50% 58%}
     .hero-img::after{background:linear-gradient(90deg,rgba(25,18,14,.62) 0%,rgba(25,18,14,.38) 36%,rgba(25,18,14,0) 62%),linear-gradient(180deg,rgba(25,18,14,.32) 0%,rgba(25,18,14,0) 18%,rgba(25,18,14,0) 50%,rgba(25,18,14,.55) 100%)}
     .en-grid{grid-template-columns:repeat(2,1fr)}
+    .ar-grid{grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+    .ar-grid button{border-radius:16px}
+    .review-card{grid-template-columns:auto 1fr;gap:24px;padding:36px 40px}
+    .review-ic{width:64px;height:64px;border-radius:18px}
+    .review-ic svg{width:32px;height:32px}
   }
   @media (min-width:760px) and (max-width:1099px){
     .room{display:grid;grid-template-columns:1.1fr 1fr}
@@ -496,6 +519,39 @@
     </div>
   </section>
 
+  <section id="around">
+    <div class="wrap">
+      <span class="eyebrow">Around</span>
+      <h2 data-i18n="around_h2">주변 환경</h2>
+      <p class="lead" data-i18n="around_lead">지저분한 술집이나 노래방 주변이 아닌 대로변에 위치해 있습니다.</p>
+      <div class="around-walk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i18n="around_walk">연세대 도보 3분 · 이화여대 5분 · 서강대 10분</span></div>
+      <div class="ar-grid" id="aroundGrid">
+        <button type="button"><img src="assets/around-01-800.jpg" alt="신촌 서울의집 주변 풍경 1" data-i18n-alt="around_alt_1" loading="lazy"></button>
+        <button type="button"><img src="assets/around-02-800.jpg" alt="신촌 서울의집 주변 풍경 2" data-i18n-alt="around_alt_2" loading="lazy"></button>
+        <button type="button"><img src="assets/around-03-800.jpg" alt="신촌 서울의집 주변 풍경 3" data-i18n-alt="around_alt_3" loading="lazy"></button>
+        <button type="button"><img src="assets/around-04-800.jpg" alt="신촌 서울의집 주변 풍경 4" data-i18n-alt="around_alt_4" loading="lazy"></button>
+        <button type="button"><img src="assets/around-05-800.jpg" alt="신촌 서울의집 주변 풍경 5" data-i18n-alt="around_alt_5" loading="lazy"></button>
+        <button type="button"><img src="assets/around-06-800.jpg" alt="신촌 서울의집 주변 풍경 6" data-i18n-alt="around_alt_6" loading="lazy"></button>
+      </div>
+      <p class="photo-note" data-i18n="around_note">※ 사진을 누르면 크게 볼 수 있어요.</p>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <span class="eyebrow">Reviews</span>
+      <h2 data-i18n="reviews_h2">입실자 후기</h2>
+      <div class="review-card">
+        <div class="review-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.4 6.8 19.2l1-5.9L3.5 9.2l5.9-.8z"/></svg></div>
+        <div class="review-body">
+          <h3 data-i18n="reviews_h3">서울의집 실제 입실자 후기는 네이버 플레이스에 있어요</h3>
+          <p data-i18n="reviews_p">네이버 플레이스에 올라온 실제 입실자 후기를 확인해 보세요. 버튼을 누르면 네이버 플레이스 후기 페이지가 새 창으로 열립니다.</p>
+          <a class="btn btn-talk" id="reviewLink" href="https://pcmap.place.naver.com/place/1319788247/review/visitor" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8 8 0 0 1-11.8 7L4 20l1.6-4.2A8 8 0 1 1 20.5 11.5z"/></svg><span data-i18n="reviews_btn">네이버 플레이스에서 실제 입실자 후기 보기</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="en-summary" id="english" lang="en">
     <div class="wrap">
       <span class="en-title">English Summary</span>
@@ -698,6 +754,17 @@ const EN = {
   loc_dt_note:'Note', loc_note:'No elevator and no parking.',
   loc_btn_naver:'Naver Map', loc_btn_kakao:'KakaoMap', loc_btn_copy:'Copy address',
   loc_photo_alt:'Seoul-Home corridor by the window — daylight coming in from outside',
+  around_h2:'Neighborhood',
+  around_lead:'Located along a main avenue, away from noisy bars or karaoke rooms.',
+  around_walk:'Yonsei 3 min walk · Ewha 5 min · Sogang 10 min',
+  around_note:'※ Tap a photo to view it larger.',
+  around_alt_1:'Street around Seoul-Home in Sinchon 1', around_alt_2:'Street around Seoul-Home in Sinchon 2',
+  around_alt_3:'Street around Seoul-Home in Sinchon 3', around_alt_4:'Street around Seoul-Home in Sinchon 4',
+  around_alt_5:'Street around Seoul-Home in Sinchon 5', around_alt_6:'Street around Seoul-Home in Sinchon 6',
+  reviews_h2:'Resident reviews',
+  reviews_h3:'Real resident reviews of Seoul-Home are on Naver Place',
+  reviews_p:'Read what residents have said about Seoul-Home on Naver Place. Press the button below to open the visitor review page in a new tab.',
+  reviews_btn:'See resident reviews on Naver Place',
   final_h2:'Check available rooms now',
   final_p:'Tell us your move-in date and we will get back to you quickly and accurately.',
   final_talk:'Naver TalkTalk', final_kakao:'KakaoTalk', final_call:'Call us',
@@ -807,6 +874,16 @@ document.getElementById('lbPrev').onclick = () => lbTrack.scrollBy({left:-lbTrac
 document.getElementById('lbNext').onclick = () => lbTrack.scrollBy({left: lbTrack.clientWidth, behavior:'smooth'});
 document.addEventListener('keydown', e => { if(!lb.classList.contains('open')) return;
   if(e.key==='Escape') closeLB(); if(e.key==='ArrowRight') lbTrack.scrollBy({left:lbTrack.clientWidth}); if(e.key==='ArrowLeft') lbTrack.scrollBy({left:-lbTrack.clientWidth}); });
+
+// around grid -> lightbox
+const aroundBtns = document.querySelectorAll('#aroundGrid button');
+aroundBtns.forEach((b, i) => {
+  b.onclick = () => openLB(
+    T('신촌 서울의집 주변 풍경', 'Around Seoul-Home, Sinchon'),
+    Array.from({length: aroundBtns.length}, (_, k) => [`assets/around-${pad(k+1)}.jpg`, T(`신촌 서울의집 주변 풍경 ${k+1}`, `Around Seoul-Home in Sinchon ${k+1}`)]),
+    i
+  );
+});
 
 // i18n (KR/EN)
 const i18nNodes = [];
