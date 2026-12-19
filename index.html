@@ -285,21 +285,52 @@
     .hero-btns .btn{height:48px;font-size:14.5px;padding:0 14px}
   }
   @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+  /* language switch (KR/EN) */
+  .hdr-right{display:flex;align-items:center;gap:8px;flex:none}
+  .lang-switch{display:inline-flex;align-items:center;gap:1px;flex:none;border:1.5px solid var(--line);border-radius:999px;padding:2px;background:var(--paper);white-space:nowrap}
+  .lang-switch button{border:0;background:transparent;color:var(--ink-3);font:inherit;font-size:12px;font-weight:800;letter-spacing:.06em;line-height:1;padding:6px 9px;border-radius:999px;cursor:pointer}
+  .lang-switch button[aria-pressed="true"]{background:var(--accent);color:#fff}
+  .lang-switch .sep{width:1px;height:12px;background:var(--line);flex:none}
+  @media (max-width:480px){.brand small{display:none}}
+  @media (max-width:959px){.hdr-right{gap:6px}}
+  @media (max-width:359px){.lang-switch button{padding:6px 7px;font-size:11px}}
+  html.i18n-en #english{display:none}
+  html.i18n-en .room .en{display:none}
+  html.i18n-en .room h3{font-size:19px;letter-spacing:-.02em}
+  html.i18n-en .price b{font-size:21px;letter-spacing:-.02em}
+  html.i18n-en .price span{font-size:12.5px}
+  html.i18n-en .room-top{flex-wrap:wrap}
+  html.i18n-en .price{margin-left:auto}
+  html.i18n-en .room-actions .btn{font-size:12.5px;padding:0 6px}
+  html.i18n-en .dock .btn{font-size:12px;gap:4px}
+  html.i18n-en .hero-copy h1{font-size:clamp(27px,7.4vw,54px);letter-spacing:-.025em}
+  html.i18n-en .hero-price{font-size:16px}
+  html.i18n-en .hero-price b{font-size:18px}
+  html.i18n-en .why h3{letter-spacing:-.02em}
+  @media (min-width:760px){html.i18n-en .room h3{font-size:22px}html.i18n-en .price b{font-size:24px}}
 </style>
 </head>
 <body>
 
 <header id="hdr">
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="신촌 서울의집 홈">
-      <img class="mark" src="assets/logo.png" width="42" height="42" alt="신촌 서울의집 로고"><b>SEOUL-HOME</b><small>신촌 서울의집</small>
+    <a class="brand" href="#top" aria-label="신촌 서울의집 홈" data-i18n-aria="brand_home">
+      <img class="mark" src="assets/logo.png" width="42" height="42" alt="신촌 서울의집 로고" data-i18n-alt="logo_alt"><b>SEOUL-HOME</b><small data-i18n="brand_sub">신촌 서울의집</small>
     </a>
-    <nav class="menu" aria-label="주요 메뉴">
-      <a href="#rooms">객실</a><a href="#options">기본 옵션</a><a href="#common">공용시설</a><a href="#faq">자주 묻는 질문</a><a href="#location">오시는 길</a><a href="#english" class="lang" lang="en">EN</a>
+    <nav class="menu" aria-label="주요 메뉴" data-i18n-aria="nav_label">
+      <a href="#rooms" data-i18n="nav_rooms">객실</a><a href="#options" data-i18n="nav_options">기본 옵션</a><a href="#common" data-i18n="nav_common">공용시설</a><a href="#faq" data-i18n="nav_faq">자주 묻는 질문</a><a href="#location" data-i18n="nav_location">오시는 길</a>
     </nav>
-    <div class="hdr-ctas">
-      <a class="btn btn-kakao hdr-cta" href="https://pf.kakao.com/_NErxhG/chat" target="_blank" rel="noopener">카톡 상담</a>
-      <a class="btn btn-talk hdr-cta" href="https://talk.naver.com/ct/w4etvc" target="_blank" rel="noopener">톡톡 상담</a>
+    <div class="hdr-right">
+      <div class="lang-switch" role="group" aria-label="Language / 언어">
+        <button type="button" data-lang="ko" aria-pressed="true">KR</button>
+        <span class="sep" aria-hidden="true"></span>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <div class="hdr-ctas">
+        <a class="btn btn-kakao hdr-cta" href="https://pf.kakao.com/_NErxhG/chat" target="_blank" rel="noopener" data-i18n="cta_kakao">카톡 상담</a>
+        <a class="btn btn-talk hdr-cta" href="https://talk.naver.com/ct/w4etvc" target="_blank" rel="noopener" data-i18n="cta_talk">톡톡 상담</a>
+      </div>
     </div>
   </div>
 </header>
@@ -307,21 +338,21 @@
 <main id="top">
   <section class="hero">
     <div class="hero-img">
-      <img src="assets/hero-1600.jpg" srcset="assets/hero-1600.jpg 1600w, assets/hero-2400.jpg 2400w" sizes="100vw" width="2400" height="1600" alt="서울의집 객실 내부 — 밝은 창가와 침대, 책상이 있는 방" fetchpriority="high">
+      <img src="assets/hero-1600.jpg" srcset="assets/hero-1600.jpg 1600w, assets/hero-2400.jpg 2400w" sizes="100vw" width="2400" height="1600" alt="서울의집 객실 내부 — 밝은 창가와 침대, 책상이 있는 방" data-i18n-alt="hero_alt" fetchpriority="high">
     </div>
     <div class="hero-copy">
       <div class="wrap">
-        <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>서울 서대문구 명물길 63 · 4~5층 (창천동 2-80)</span>
-        <h1>신촌 여성전용 고시원,<br>서울의집</h1>
-        <p class="hero-price">월 <b>78만원</b>부터 · 기본 2개월부터</p>
-        <p class="hero-desc">모든 방에 외부 대형 이중창과 개인 욕실이 있는 신촌 여성 전용 원룸형 고시원. 기본 2개월부터 계약하고 1개월·주 단위는 개별 상담해 드려요. 연세대·이화여대·서강대와 가깝고 외국인 입실도 가능해요.</p>
+        <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i18n="hero_tag">서울 서대문구 명물길 63 · 4~5층 (창천동 2-80)</span></span>
+        <h1 data-i18n-html="hero_title">신촌 여성전용 고시원,<br>서울의집</h1>
+        <p class="hero-price" data-i18n-html="hero_price">월 <b>78만원</b>부터 · 기본 2개월부터</p>
+        <p class="hero-desc" data-i18n="hero_desc">모든 방에 외부 대형 이중창과 개인 욕실이 있는 신촌 여성 전용 원룸형 고시원. 기본 2개월부터 계약하고 1개월·주 단위는 개별 상담해 드려요. 연세대·이화여대·서강대와 가깝고 외국인 입실도 가능해요.</p>
         <div class="chips">
-          <span class="chip">여성 전용</span><span class="chip">모든 방 외부 대형 이중창</span><span class="chip">기본 2개월부터</span><span class="chip">1개월·주 단위 개별 상담</span><span class="chip">외국인 입실 가능</span>
+          <span class="chip" data-i18n="chip_women">여성 전용</span><span class="chip" data-i18n="chip_window">모든 방 외부 대형 이중창</span><span class="chip" data-i18n="chip_min2">기본 2개월부터</span><span class="chip" data-i18n="chip_flexible">1개월·주 단위 개별 상담</span><span class="chip" data-i18n="chip_foreign">외국인 입실 가능</span>
         </div>
         <div class="hero-btns">
-          <a class="btn btn-light" href="#rooms">객실 보기</a>
-          <a class="btn btn-kakao" href="https://pf.kakao.com/_NErxhG/chat" target="_blank" rel="noopener">카톡으로 빈방 문의</a>
-          <a class="btn btn-talk" href="https://talk.naver.com/ct/w4etvc" target="_blank" rel="noopener">네이버 톡톡</a>
+          <a class="btn btn-light" href="#rooms" data-i18n="hero_btn_rooms">객실 보기</a>
+          <a class="btn btn-kakao" href="https://pf.kakao.com/_NErxhG/chat" target="_blank" rel="noopener" data-i18n="hero_btn_kakao">카톡으로 빈방 문의</a>
+          <a class="btn btn-talk" href="https://talk.naver.com/ct/w4etvc" target="_blank" rel="noopener" data-i18n="hero_btn_talk">네이버 톡톡</a>
         </div>
       </div>
     </div>
@@ -330,23 +361,23 @@
   <section id="rooms">
     <div class="wrap">
       <span class="eyebrow">Rooms</span>
-      <h2>19실 원룸형 — 약 3평~4평이에요</h2>
-      <p class="lead">401~409호(4층)와 501~510호(5층)로 운영합니다. 모든 방에 개인 욕실과 외부와 바로 통하는 대형 이중창이 있어요. 기본은 약 3평이고, 408·409호는 약 3.5평, 510호는 약 4평이에요. 방 번호에 따라 요금이 달라요. 계약은 기본 2개월부터이고 1개월·주 단위는 개별 상담해 주세요.</p>
+      <h2 data-i18n="rooms_h2">S · M · L · XL 타입, 약 3평~4평 원룸형</h2>
+      <p class="lead" data-i18n="rooms_lead">401~409호(4층)와 501~510호(5층)로 운영합니다. 방은 S · M · L · XL 네 가지 타입이에요 — S 타입(401~404·501~504호)과 M 타입(405~407·505~509호)은 약 3평, L 타입(408·409호)은 약 3.5평, XL 타입(510호)은 약 4평이에요. 모든 방에 개인 욕실과 외부와 바로 통하는 대형 이중창이 있어요. 방 번호에 따라 요금이 달라요. 계약은 기본 2개월부터이고 1개월·주 단위는 개별 상담해 주세요.</p>
       <div class="room-list" id="roomList"></div>
-      <p class="photo-note">※ 사진은 401~404·501~504호, 405~407·505~509호, 408·409호, 510호 객실의 실제 사진입니다. 사진 속 침구와 소품은 촬영 연출이며, 입실 시 기본 가구·가전이 갖춰진 상태로 드립니다.</p>
+      <p class="photo-note" data-i18n="rooms_note">※ 사진은 401~404·501~504호, 405~407·505~509호, 408·409호, 510호 객실의 실제 사진입니다. 사진 속 침구와 소품은 촬영 연출이며, 입실 시 기본 가구·가전이 갖춰진 상태로 드립니다.</p>
 
       <div class="included reveal">
         <div>
           <span class="eyebrow" style="color:#e0b1a6">Included</span>
-          <h3>요금에 이런 것들이<br>포함돼 있어요</h3>
+          <h3 data-i18n-html="inc_h3">요금에 이런 것들이<br>포함돼 있어요</h3>
         </div>
         <div>
           <div class="inc-grid">
-            <div><i>✓</i>전기 · 수도 · 가스</div><div><i>✓</i>인터넷 · Wi-Fi</div><div><i>✓</i>공용 드럼세탁기 · 건조기</div>
-            <div><i>✓</i>밥 · 라면 · 원두커피</div><div><i>✓</i>계란 무료 제공</div><div><i>✓</i>개인 욕실</div>
-            <div><i>✓</i>외부 대형 이중창</div><div><i>✓</i>개별 에어컨 · 벽걸이 TV</div><div><i>✓</i>기본 2개월부터</div>
+            <div><i>✓</i><span data-i18n="inc_1">전기 · 수도 · 가스</span></div><div><i>✓</i><span data-i18n="inc_2">인터넷 · Wi-Fi</span></div><div><i>✓</i><span data-i18n="inc_3">공용 드럼세탁기 · 건조기</span></div>
+            <div><i>✓</i><span data-i18n="inc_4">밥 · 라면 · 원두커피</span></div><div><i>✓</i><span data-i18n="inc_5">계란 무료 제공</span></div><div><i>✓</i><span data-i18n="inc_6">개인 욕실</span></div>
+            <div><i>✓</i><span data-i18n="inc_7">외부 대형 이중창</span></div><div><i>✓</i><span data-i18n="inc_8">개별 에어컨 · 벽걸이 TV</span></div><div><i>✓</i><span data-i18n="inc_9">기본 2개월부터</span></div>
           </div>
-          <p class="note">월 요금은 방 번호에 따라 78만~85만 원, 보증금은 30만~50만 원, 퇴실 청소비는 5만 원이에요.<br>계약은 기본 2개월부터이며, 1개월·주 단위는 개별 상담해 드려요. (2026년 12월 기준)</p>
+          <p class="note" data-i18n-html="inc_note">월 요금은 방 번호에 따라 78만~85만 원, 보증금은 30만~50만 원, 퇴실 청소비는 5만 원이에요.<br>계약은 기본 2개월부터이며, 1개월·주 단위는 개별 상담해 드려요. (2026년 12월 기준)</p>
         </div>
       </div>
     </div>
@@ -355,40 +386,40 @@
   <section id="options">
     <div class="wrap">
       <span class="eyebrow">In every room</span>
-      <h2>모든 방 기본 옵션</h2>
-      <p class="lead">어느 방을 고르셔도 기본 가구와 가전이 갖춰져 있어요. 약 3평~4평 원룸형, 개인 욕실, 외부 대형 이중창이 모든 방의 기본입니다.</p>
+      <h2 data-i18n="opt_h2">모든 방 기본 옵션</h2>
+      <p class="lead" data-i18n="opt_lead">어느 방을 고르셔도 기본 가구와 가전이 갖춰져 있어요. 약 3평~4평 원룸형, 개인 욕실, 외부 대형 이중창이 모든 방의 기본입니다.</p>
       <div class="opt-grid">
-        <div class="opt"><div class="dot">✓</div><div><b>개인 욕실</b><span>공용 샤워실 없이 방 안에서</span></div></div>
-        <div class="opt"><div class="dot">✓</div><div><b>외부 대형 이중창</b><span>모든 방 외창 · 창 2개인 방도 있음</span></div></div>
-        <div class="opt"><div class="dot">✓</div><div><b>개별 에어컨</b><span>방마다 따로 조절</span></div></div>
-        <div class="opt"><div class="dot">✓</div><div><b>벽걸이 TV</b><span>객실 기본 제공</span></div></div>
-        <div class="opt"><div class="dot">✓</div><div><b>냉장고</b><span>객실 기본 제공</span></div></div>
-        <div class="opt"><div class="dot">✓</div><div><b>전자레인지</b><span>객실 기본 제공</span></div></div>
-        <div class="opt"><div class="dot">✓</div><div><b>책상 · 의자</b><span>공부·업무용 책상</span></div></div>
-        <div class="opt"><div class="dot">✓</div><div><b>침대</b><span>객실 기본 제공</span></div></div>
-        <div class="opt"><div class="dot">✓</div><div><b>디지털 도어락</b><span>층 입구·객실 이중 잠금</span></div></div>
-        <div class="opt"><div class="dot">✓</div><div><b>24시간 CCTV</b><span>공용 공간 관리</span></div></div>
-        <div class="opt"><div class="dot">✓</div><div><b>ALC 벽돌 방음</b><span>방음 시공</span></div></div>
-        <div class="opt"><div class="dot">✓</div><div><b>무료 Wi-Fi</b><span>인터넷 요금 포함</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b1">개인 욕실</b><span data-i18n="opt_s1">공용 샤워실 없이 방 안에서</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b2">외부 대형 이중창</b><span data-i18n="opt_s2">모든 방 외창 · 창 2개인 방도 있음</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b3">개별 에어컨</b><span data-i18n="opt_s3">방마다 따로 조절</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b4">벽걸이 TV</b><span data-i18n="opt_s4">객실 기본 제공</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b5">냉장고</b><span data-i18n="opt_s5">객실 기본 제공</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b6">전자레인지</b><span data-i18n="opt_s6">객실 기본 제공</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b7">책상 · 의자</b><span data-i18n="opt_s7">공부·업무용 책상</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b8">침대</b><span data-i18n="opt_s8">객실 기본 제공</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b9">디지털 도어락</b><span data-i18n="opt_s9">층 입구·객실 이중 잠금</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b10">24시간 CCTV</b><span data-i18n="opt_s10">공용 공간 관리</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b11">ALC 벽돌 방음</b><span data-i18n="opt_s11">방음 시공</span></div></div>
+        <div class="opt"><div class="dot">✓</div><div><b data-i18n="opt_b12">무료 Wi-Fi</b><span data-i18n="opt_s12">인터넷 요금 포함</span></div></div>
       </div>
       <div class="opt-list">
-        <span>약 3평~4평 원룸형</span><span>여성 전용</span><span>4층·5층 독립 사용</span><span>대형 이중창</span><span>개인 욕실</span>
+        <span data-i18n="opt_chip1">약 3평~4평 원룸형</span><span data-i18n="opt_chip2">여성 전용</span><span data-i18n="opt_chip3">4층·5층 독립 사용</span><span data-i18n="opt_chip4">대형 이중창</span><span data-i18n="opt_chip5">개인 욕실</span>
       </div>
-      <p class="photo-note">※ 사진 속 침구와 소품은 촬영 연출이에요. 입실하시면 기본 가구와 가전이 갖춰진 깨끗한 상태로 드려요.</p>
+      <p class="photo-note" data-i18n="opt_note">※ 사진 속 침구와 소품은 촬영 연출이에요. 입실하시면 기본 가구와 가전이 갖춰진 깨끗한 상태로 드려요.</p>
     </div>
   </section>
 
   <section id="why">
     <div class="wrap">
       <span class="eyebrow">Why Seoul-Home</span>
-      <h2>서울의집의 강점</h2>
+      <h2 data-i18n="why_h2">서울의집의 강점</h2>
       <div class="why-grid">
-        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.4"/></svg></div><h3>여성 전용</h3><p>외부인(특히 남성)의 출입과 숙박을 제한해요. 4층·5층을 입주민만 독립적으로 사용합니다.</p></div>
-        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16M4 12h16"/></svg></div><h3>모든 방 외부 대형 이중창</h3><p>19실 전부 외부와 바로 통하는 대형 이중창이에요. 채광과 환기가 잘되고, 창이 2개인 방도 있어요.</p></div>
-        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v8H5zM7 11V8a5 5 0 0 1 10 0v3M8 15h8"/></svg></div><h3>모든 방 개인 욕실</h3><p>공용 샤워실을 쓰지 않고 모든 호실에 개인 욕실이 있어요.</p></div>
-        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="15" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10.5h16"/></svg></div><h3>기본 2개월부터 · 외국인 입실 가능</h3><p>기본 2개월부터 입실할 수 있고, 1개월·주 단위는 개별 상담해 드려요. 외국인 유학생·거주자도 입실할 수 있고 영어로도 안내해 드려요.</p></div>
-        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3>연세대 3분 · 이화여대 5분 · 서강대 10분</h3><p>신촌 대로변에 있어 연세대 도보 3분, 이화여대 5분, 서강대 10분 거리예요. 주변에 술집·노래방 같은 유흥시설이 없어 조용해요.</p></div>
-        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="16" rx="3"/><circle cx="12" cy="13" r="3.2"/><path d="M8.5 7.5h.01M12 7.5h.01M15.5 7.5h.01"/></svg></div><h3>무료 세탁·건조 · 계란 무료 제공 · 밥·라면·커피</h3><p>공용 세탁실의 드럼세탁기와 건조기를 무료로 쓰고, 공용 주방에서 밥·라면·원두커피를 무료로 이용할 수 있어요. 공용냉장고의 계란은 무료로 제공돼요.</p></div>
+        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.4"/></svg></div><h3 data-i18n="why1_h">여성 전용</h3><p data-i18n="why1_p">외부인(특히 남성)의 출입과 숙박을 제한해요. 4층·5층을 입주민만 독립적으로 사용합니다.</p></div>
+        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16M4 12h16"/></svg></div><h3 data-i18n="why2_h">모든 방 외부 대형 이중창</h3><p data-i18n="why2_p">19실 전부 외부와 바로 통하는 대형 이중창이에요. 채광과 환기가 잘되고, 창이 2개인 방도 있어요.</p></div>
+        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v8H5zM7 11V8a5 5 0 0 1 10 0v3M8 15h8"/></svg></div><h3 data-i18n="why3_h">모든 방 개인 욕실</h3><p data-i18n="why3_p">공용 샤워실을 쓰지 않고 모든 호실에 개인 욕실이 있어요.</p></div>
+        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="15" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10.5h16"/></svg></div><h3 data-i18n="why4_h">기본 2개월부터 · 외국인 입실 가능</h3><p data-i18n="why4_p">기본 2개월부터 입실할 수 있고, 1개월·주 단위는 개별 상담해 드려요. 외국인 유학생·거주자도 입실할 수 있고 영어로도 안내해 드려요.</p></div>
+        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3 data-i18n="why5_h">연세대 3분 · 이화여대 5분 · 서강대 10분</h3><p data-i18n="why5_p">신촌 대로변에 있어 연세대 도보 3분, 이화여대 5분, 서강대 10분 거리예요. 주변에 술집·노래방 같은 유흥시설이 없어 조용해요.</p></div>
+        <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="16" rx="3"/><circle cx="12" cy="13" r="3.2"/><path d="M8.5 7.5h.01M12 7.5h.01M15.5 7.5h.01"/></svg></div><h3 data-i18n="why6_h">무료 세탁·건조 · 계란 무료 제공 · 밥·라면·커피</h3><p data-i18n="why6_p">공용 세탁실의 드럼세탁기와 건조기를 무료로 쓰고, 공용 주방에서 밥·라면·원두커피를 무료로 이용할 수 있어요. 공용냉장고의 계란은 무료로 제공돼요.</p></div>
       </div>
     </div>
   </section>
@@ -396,47 +427,47 @@
   <section id="common">
     <div class="wrap">
       <span class="eyebrow">Shared space</span>
-      <h2>공용 공간</h2>
-      <p class="lead">4층 공용 주방에서 밥·라면·원두커피를 무료로 이용할 수 있어요. 공용냉장고의 계란은 무료로 제공돼요. 공용 세탁실의 드럼세탁기와 건조기도 무료입니다.</p>
+      <h2 data-i18n="common_h2">공용 공간</h2>
+      <p class="lead" data-i18n="common_lead">4층 공용 주방에서 밥·라면·원두커피를 무료로 이용할 수 있어요. 공용냉장고의 계란은 무료로 제공돼요. 공용 세탁실의 드럼세탁기와 건조기도 무료입니다.</p>
       <div class="cm-grid" id="cmGrid"></div>
       <div class="cm-feats">
-        <span>4층 공용 주방</span><span>드럼세탁기 · 건조기 무료</span><span>밥 · 라면</span><span>계란 무료 제공</span><span>원두커피</span><span>정수기 · 공용냉장고</span><span>24시간 CCTV</span><span>층 입구 · 객실 이중 도어락</span>
+        <span data-i18n="cf_1">4층 공용 주방</span><span data-i18n="cf_2">드럼세탁기 · 건조기 무료</span><span data-i18n="cf_3">밥 · 라면</span><span data-i18n="cf_4">계란 무료 제공</span><span data-i18n="cf_5">원두커피</span><span data-i18n="cf_6">정수기 · 공용냉장고</span><span data-i18n="cf_7">24시간 CCTV</span><span data-i18n="cf_8">층 입구 · 객실 이중 도어락</span>
       </div>
-      <p class="photo-note">※ 공용 주방은 4층에 있어요. 5층에는 따로 주방이 없어 4층 주방을 이용합니다.</p>
+      <p class="photo-note" data-i18n="common_note">※ 공용 주방은 4층에 있어요. 5층에는 따로 주방이 없어 4층 주방을 이용합니다.</p>
     </div>
   </section>
 
   <section id="faq">
     <div class="wrap">
       <span class="eyebrow">FAQ</span>
-      <h2>자주 묻는 질문</h2>
+      <h2 data-i18n="faq_h2">자주 묻는 질문</h2>
       <div class="faq">
-        <details open><summary>월세와 보증금은 얼마인가요?</summary><div class="ans"><ul>
-          <li>방 번호에 따라 월 78만·80만·83만·85만 원이에요.</li>
+        <details open><summary data-i18n="faq1_q">월세와 보증금은 얼마인가요?</summary><div class="ans" data-i18n-html="faq1_a"><ul>
+          <li>타입별 월세는 S 타입(401~404·501~504호) 78만 원, M 타입(405~407·505~509호) 80만 원, L 타입(408·409호) 83만 원, XL 타입(510호) 85만 원이에요.</li>
           <li>보증금은 30만~50만 원, 퇴실 시 청소비 5만 원이 있어요.</li>
           <li>계약은 기본 2개월부터이고, 1개월·주 단위는 개별 상담해 드려요. 관리비 조건도 함께 문의해 주세요. (2026년 12월 기준)</li></ul></div></details>
-        <details><summary>방 안에 화장실과 샤워실이 있나요?</summary><div class="ans"><ul>
+        <details><summary data-i18n="faq2_q">방 안에 화장실과 샤워실이 있나요?</summary><div class="ans" data-i18n-html="faq2_a"><ul>
           <li>모든 호실에 개인 욕실이 있습니다. 공용 샤워실을 쓰지 않습니다.</li></ul></div></details>
-        <details><summary>한 달만 살 수 있나요?</summary><div class="ans"><ul>
+        <details><summary data-i18n="faq3_q">한 달만 살 수 있나요?</summary><div class="ans" data-i18n-html="faq3_a"><ul>
           <li>기본 계약 기간은 2개월부터예요. 1개월·주 단위 입실은 개별 상담해 드려요.</li>
           <li>어학당, 인턴, 실습, 기숙사 대기 중인 분들이 많이 이용합니다.</li></ul></div></details>
-        <details><summary>모든 방에 창문이 있나요?</summary><div class="ans"><ul>
+        <details><summary data-i18n="faq4_q">모든 방에 창문이 있나요?</summary><div class="ans" data-i18n-html="faq4_a"><ul>
           <li>네, 서울의집은 모든 방이 외창이에요. 외부와 바로 통하는 대형 이중창이라 채광과 환기가 되고, 창이 2개인 방도 있어요.</li></ul></div></details>
-        <details><summary>연세대, 이화여대, 서강대에서 얼마나 걸리나요?</summary><div class="ans"><ul>
+        <details><summary data-i18n="faq5_q">연세대, 이화여대, 서강대에서 얼마나 걸리나요?</summary><div class="ans" data-i18n-html="faq5_a"><ul>
           <li>걸어서 연세대 3분, 이화여대 5분, 서강대 10분 거리예요.</li></ul></div></details>
-        <details><summary>안전한가요?</summary><div class="ans"><ul>
+        <details><summary data-i18n="faq6_q">안전한가요?</summary><div class="ans" data-i18n-html="faq6_a"><ul>
           <li>여성 전용이고 4~5층을 독립적으로 사용해요.</li>
           <li>층 입구와 각 객실에 도어락이 있어 이중으로 잠기고, 공용 공간은 24시간 CCTV로 관리해요.</li>
           <li>대로변에 있어 늦은 귀가에도 밝아요.</li></ul></div></details>
-        <details><summary>친구나 가족이 방에 올 수 있나요?</summary><div class="ans"><ul>
+        <details><summary data-i18n="faq7_q">친구나 가족이 방에 올 수 있나요?</summary><div class="ans" data-i18n-html="faq7_a"><ul>
           <li>입실자의 안전을 위해 외부인(특히 남성)의 출입과 숙박을 제한합니다.</li></ul></div></details>
-        <details><summary>외국인도 가능한가요?</summary><div class="ans"><ul>
+        <details><summary data-i18n="faq8_q">외국인도 가능한가요?</summary><div class="ans" data-i18n-html="faq8_a"><ul>
           <li>가능해요. 여러 나라 유학생이 거주하고 있고, 영어로 안내해 드립니다.</li></ul></div></details>
-        <details><summary>엘리베이터와 주차가 있나요?</summary><div class="ans"><ul>
+        <details><summary data-i18n="faq9_q">엘리베이터와 주차가 있나요?</summary><div class="ans" data-i18n-html="faq9_a"><ul>
           <li>엘리베이터와 주차는 없습니다.</li></ul></div></details>
-        <details><summary>계란은 무료로 제공되나요?</summary><div class="ans"><ul>
+        <details><summary data-i18n="faq10_q">계란은 무료로 제공되나요?</summary><div class="ans" data-i18n-html="faq10_a"><ul>
           <li>네, 공용냉장고의 계란이 무료로 제공돼요. 공용 주방의 밥·라면·원두커피도 무료로 이용할 수 있습니다.</li></ul></div></details>
-        <details><summary>빈방이 있나요?</summary><div class="ans"><ul>
+        <details><summary data-i18n="faq11_q">빈방이 있나요?</summary><div class="ans" data-i18n-html="faq11_a"><ul>
           <li>빈방이 자주 없어요. 네이버 톡톡, 카카오톡, 전화 070-8098-3061로 현재 빈방을 문의해 주세요.</li></ul></div></details>
       </div>
     </div>
@@ -445,22 +476,22 @@
   <section id="location">
     <div class="wrap">
       <span class="eyebrow">Location</span>
-      <h2>오시는 길</h2>
+      <h2 data-i18n="loc_h2">오시는 길</h2>
       <div class="loc">
         <div class="loc-card reveal">
           <dl>
-            <dt>주소</dt><dd>서울특별시 서대문구 명물길 63, 4~5층<small>창천동 2-80 · 명륜진사갈비 건물 4, 5층</small></dd>
-            <dt>전화</dt><dd><a href="tel:07080983061">070-8098-3061</a><small>네이버 톡톡 · 카카오톡 · WhatsApp 상담 가능</small></dd>
-            <dt>도보 거리</dt><dd class="walk" style="margin-top:4px">연세대 <b>3분</b> · 이화여대 <b>5분</b> · 서강대 <b>10분</b></dd>
-            <dt>참고</dt><dd>엘리베이터와 주차는 없습니다.</dd>
+            <dt data-i18n="loc_dt_addr">주소</dt><dd><span data-i18n="loc_addr">서울특별시 서대문구 명물길 63, 4~5층</span><small data-i18n="loc_addr_s">창천동 2-80 · 명륜진사갈비 건물 4, 5층</small></dd>
+            <dt data-i18n="loc_dt_phone">전화</dt><dd><a href="tel:07080983061">070-8098-3061</a><small data-i18n="loc_phone_s">네이버 톡톡 · 카카오톡 · WhatsApp 상담 가능</small></dd>
+            <dt data-i18n="loc_dt_walk">도보 거리</dt><dd class="walk" style="margin-top:4px" data-i18n-html="loc_walk">연세대 <b>3분</b> · 이화여대 <b>5분</b> · 서강대 <b>10분</b></dd>
+            <dt data-i18n="loc_dt_note">참고</dt><dd data-i18n="loc_note">엘리베이터와 주차는 없습니다.</dd>
           </dl>
           <div class="map-btns">
-            <a class="btn btn-line" href="https://m.place.naver.com/place/1319788247/home" target="_blank" rel="noopener">네이버 지도</a>
-            <a class="btn btn-line" href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%20%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EB%AA%85%EB%AC%BC%EA%B8%B8%2063" target="_blank" rel="noopener">카카오맵</a>
-            <button class="btn btn-line" id="copyAddr" type="button">주소 복사</button>
+            <a class="btn btn-line" href="https://m.place.naver.com/place/1319788247/home" target="_blank" rel="noopener" data-i18n="loc_btn_naver">네이버 지도</a>
+            <a class="btn btn-line" href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%20%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EB%AA%85%EB%AC%BC%EA%B8%B8%2063" target="_blank" rel="noopener" data-i18n="loc_btn_kakao">카카오맵</a>
+            <button class="btn btn-line" id="copyAddr" type="button" data-i18n="loc_btn_copy">주소 복사</button>
           </div>
         </div>
-        <div class="loc-photo reveal"><img src="assets/common-07-800.jpg" alt="서울의집 창가 복도 — 밖으로 채광이 들어오는 복도" loading="lazy"></div>
+        <div class="loc-photo reveal"><img src="assets/common-07-800.jpg" alt="서울의집 창가 복도 — 밖으로 채광이 들어오는 복도" data-i18n-alt="loc_photo_alt" loading="lazy"></div>
       </div>
     </div>
   </section>
@@ -474,16 +505,16 @@
         <div class="en-card">
           <h3>Rooms &amp; rates (as of Dec 2026)</h3>
           <ul>
-            <li>Rooms 401–404 &amp; 501–504: KRW 780,000 / month — approx. 3 pyeong (~9.9 m²)</li>
-            <li>Rooms 405–407 &amp; 505–509: KRW 800,000 / month — approx. 3 pyeong (~9.9 m²)</li>
-            <li>Rooms 408–409: KRW 830,000 / month — approx. 3.5 pyeong (~11.6 m²)</li>
-            <li>Room 510: KRW 850,000 / month — approx. 4 pyeong (~13.2 m²)</li>
+            <li><b>Type S</b> — Rooms 401–404 &amp; 501–504: KRW 780,000 / month — approx. 3 pyeong (~9.9 m²)</li>
+            <li><b>Type M</b> — Rooms 405–407 &amp; 505–509: KRW 800,000 / month — approx. 3 pyeong (~9.9 m²)</li>
+            <li><b>Type L</b> — Rooms 408–409: KRW 830,000 / month — approx. 3.5 pyeong (~11.6 m²)</li>
+            <li><b>Type XL</b> — Room 510: KRW 850,000 / month — approx. 4 pyeong (~13.2 m²)</li>
             <li>Deposit KRW 300,000–500,000. Move-out cleaning KRW 50,000. Minimum contract 2 months; 1-month or weekly stays by individual consultation.</li>
           </ul>
         </div>
         <div class="en-card">
           <h3>Included &amp; in every room</h3>
-          <p>Electricity, water, gas and internet are included. Free use of shared drum washers and dryers, rice, ramen and coffee; eggs from the shared fridge are provided free. Each room: approx. 3 pyeong (~9.9 m²) studio — 408–409 approx. 3.5 pyeong (~11.6 m²), 510 approx. 4 pyeong (~13.2 m²). Private bathroom, exterior double-glazed window, individual A/C, wall TV, fridge, microwave, desk, bed, digital door lock. ALC brick soundproofing, 24h CCTV, double door locks at floor entrance and room. No elevator, no parking.</p>
+          <p>Electricity, water, gas and internet are included. Free use of shared drum washers and dryers, rice, ramen and coffee; eggs from the shared fridge are provided free. Each room: Types S and M approx. 3 pyeong (~9.9 m²) studio — Type L (408–409) approx. 3.5 pyeong (~11.6 m²), Type XL (510) approx. 4 pyeong (~13.2 m²). Private bathroom, exterior double-glazed window, individual A/C, wall TV, fridge, microwave, desk, bed, digital door lock. ALC brick soundproofing, 24h CCTV, double door locks at floor entrance and room. No elevator, no parking.</p>
         </div>
         <div class="en-card">
           <h3>Location</h3>
@@ -501,119 +532,262 @@
 
   <div class="final reveal" style="margin-top:72px">
     <span class="eyebrow" style="color:#e0b1a6">Contact</span>
-    <h2>지금 빈방을 확인해 보세요</h2>
-    <p>입실 예정일을 알려주시면 빠르고 정확하게 안내해 드려요.</p>
+    <h2 data-i18n="final_h2">지금 빈방을 확인해 보세요</h2>
+    <p data-i18n="final_p">입실 예정일을 알려주시면 빠르고 정확하게 안내해 드려요.</p>
     <div class="hero-btns">
-      <a class="btn btn-talk" href="https://talk.naver.com/ct/w4etvc" target="_blank" rel="noopener">네이버 톡톡 상담</a>
-      <a class="btn btn-kakao" href="https://pf.kakao.com/_NErxhG/chat" target="_blank" rel="noopener">카톡 상담</a>
-      <a class="btn btn-light" href="tel:07080983061">전화 문의</a>
+      <a class="btn btn-talk" href="https://talk.naver.com/ct/w4etvc" target="_blank" rel="noopener" data-i18n="final_talk">네이버 톡톡 상담</a>
+      <a class="btn btn-kakao" href="https://pf.kakao.com/_NErxhG/chat" target="_blank" rel="noopener" data-i18n="final_kakao">카톡 상담</a>
+      <a class="btn btn-light" href="tel:07080983061" data-i18n="final_call">전화 문의</a>
     </div>
   </div>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="brand"><img class="mark" src="assets/logo.png" width="42" height="42" alt="신촌 서울의집 로고"><b>SEOUL-HOME</b><small>신촌 서울의집</small></div>
-    <p>서울특별시 서대문구 명물길 63, 4~5층 (창천동 2-80)</p>
-    <p>대표 정지연 · 사업자등록번호 660-12-02161</p>
-    <p>전화 070-8098-3061</p>
+    <div class="brand"><img class="mark" src="assets/logo.png" width="42" height="42" alt="신촌 서울의집 로고" data-i18n-alt="logo_alt"><b>SEOUL-HOME</b><small data-i18n="brand_sub">신촌 서울의집</small></div>
+    <p data-i18n="foot_addr">서울특별시 서대문구 명물길 63, 4~5층 (창천동 2-80)</p>
+    <p data-i18n="foot_rep">대표 정지연 · 사업자등록번호 660-12-02161</p>
+    <p data-i18n="foot_phone">전화 070-8098-3061</p>
     <div class="sns">
-      <a href="https://talk.naver.com/ct/w4etvc" target="_blank" rel="noopener">네이버 톡톡</a>
-      <a href="https://pf.kakao.com/_NErxhG" target="_blank" rel="noopener">카카오톡 채널</a>
-      <a href="https://open.kakao.com/o/saiYlNZg" target="_blank" rel="noopener">카카오톡 오픈톡</a>
-      <a href="https://blog.naver.com/wjdwldus20" target="_blank" rel="noopener">네이버 블로그</a>
-      <a href="https://www.instagram.com/seoulhome20" target="_blank" rel="noopener">인스타그램</a>
-      <a href="https://wa.me/821063456863" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://naver.me/xn6d3Qj9" target="_blank" rel="noopener">네이버 플레이스</a>
-      <a href="https://gobang.kr/place/9496" target="_blank" rel="noopener">고방</a>
+      <a href="https://talk.naver.com/ct/w4etvc" target="_blank" rel="noopener" data-i18n="sns_talk">네이버 톡톡</a>
+      <a href="https://pf.kakao.com/_NErxhG" target="_blank" rel="noopener" data-i18n="sns_kakao_ch">카카오톡 채널</a>
+      <a href="https://open.kakao.com/o/saiYlNZg" target="_blank" rel="noopener" data-i18n="sns_kakao_open">카카오톡 오픈톡</a>
+      <a href="https://blog.naver.com/wjdwldus20" target="_blank" rel="noopener" data-i18n="sns_blog">네이버 블로그</a>
+      <a href="https://www.instagram.com/seoulhome20" target="_blank" rel="noopener" data-i18n="sns_insta">인스타그램</a>
+      <a href="https://wa.me/821063456863" target="_blank" rel="noopener" data-i18n="sns_wa">WhatsApp</a>
+      <a href="https://naver.me/xn6d3Qj9" target="_blank" rel="noopener" data-i18n="sns_place">네이버 플레이스</a>
+      <a href="https://gobang.kr/place/9496" target="_blank" rel="noopener" data-i18n="sns_gobang">고방</a>
     </div>
-    <p style="margin-top:16px">© 2026 신촌 여성전용 고시원 서울의집. All rights reserved.</p>
+    <p style="margin-top:16px" data-i18n="foot_copy">© 2026 신촌 여성전용 고시원 서울의집. All rights reserved.</p>
   </div>
 </footer>
 
 <div class="dock">
-  <a class="btn btn-line" href="tel:07080983061"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h3.5l1.8 4.6-2.3 1.5a11 11 0 0 0 6.4 6.4l1.5-2.3 4.6 1.8V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5.5a2 2 0 0 1 2-2z"/></svg>전화</a>
-  <a class="btn btn-kakao" href="https://pf.kakao.com/_NErxhG/chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5c-5 0-9 3.2-9 7.1 0 2.5 1.6 4.7 4.1 6l-.9 3.4c-.1.3.3.6.6.4l4-2.7c.4 0 .8.1 1.2.1 5 0 9-3.2 9-7.2S17 3.5 12 3.5z"/></svg>카톡 문의</a>
-  <a class="btn btn-talk" href="https://talk.naver.com/ct/w4etvc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8 8 0 0 1-11.8 7L4 20l1.6-4.2A8 8 0 1 1 20.5 11.5z"/></svg>톡톡 문의</a>
+  <a class="btn btn-line" href="tel:07080983061"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h3.5l1.8 4.6-2.3 1.5a11 11 0 0 0 6.4 6.4l1.5-2.3 4.6 1.8V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5.5a2 2 0 0 1 2-2z"/></svg><span data-i18n="dock_call">전화</span></a>
+  <a class="btn btn-kakao" href="https://pf.kakao.com/_NErxhG/chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5c-5 0-9 3.2-9 7.1 0 2.5 1.6 4.7 4.1 6l-.9 3.4c-.1.3.3.6.6.4l4-2.7c.4 0 .8.1 1.2.1 5 0 9-3.2 9-7.2S17 3.5 12 3.5z"/></svg><span data-i18n="dock_kakao">카톡 문의</span></a>
+  <a class="btn btn-talk" href="https://talk.naver.com/ct/w4etvc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8 8 0 0 1-11.8 7L4 20l1.6-4.2A8 8 0 1 1 20.5 11.5z"/></svg><span data-i18n="dock_talk">톡톡 문의</span></a>
 </div>
 
 <div class="lb" id="lb" aria-hidden="true">
-  <div class="lb-top"><span id="lbTitle"></span><span id="lbCount"></span><button class="lb-close" id="lbClose" aria-label="닫기">×</button></div>
+  <div class="lb-top"><span id="lbTitle"></span><span id="lbCount"></span><button class="lb-close" id="lbClose" aria-label="닫기" data-i18n-aria="lb_close">×</button></div>
   <div class="lb-track" id="lbTrack"></div>
-  <button class="arrow prev" id="lbPrev" aria-label="이전">‹</button>
-  <button class="arrow next" id="lbNext" aria-label="다음">›</button>
+  <button class="arrow prev" id="lbPrev" aria-label="이전" data-i18n-aria="lb_prev">‹</button>
+  <button class="arrow next" id="lbNext" aria-label="다음" data-i18n-aria="lb_next">›</button>
 </div>
 
 <script>
 const KAKAO = 'https://pf.kakao.com/_NErxhG/chat';
 const TALK = 'https://talk.naver.com/ct/w4etvc';
 const ROOMS = [
-  { key:'s', name:'401~404 · 501~504호', en:'4F 401–404 · 5F 501–504', price:78, rooms:'4층 401~404호 · 5층 501~504호', badge:'4·5층', count:17,
-    desc:'4층 401~404호와 5층 501~504호예요. 약 3평 원룸형으로 개인 욕실과 외부 대형 이중창이 있어요.',
-    points:['약 3평 원룸형','개인 욕실','외부 대형 이중창','여성 전용'] },
-  { key:'m', name:'405~407 · 505~509호', en:'4F 405–407 · 5F 505–509', price:80, rooms:'4층 405~407호 · 5층 505~509호', badge:'4·5층', count:14,
-    desc:'4층 405~407호와 5층 505~509호예요. 약 3평 원룸형으로 개인 욕실과 외부 대형 이중창이 있어요. 창이 2개인 방도 있어요.',
-    points:['약 3평 원룸형','개인 욕실','외부 대형 이중창','여성 전용'] },
-  { key:'l', name:'408 · 409호', en:'4F 408–409', price:83, rooms:'4층 408 · 409호', badge:'4층', count:11,
-    desc:'4층 408·409호예요. 약 3.5평 원룸형으로 개인 욕실과 외부 대형 이중창이 있어요.',
-    points:['약 3.5평 원룸형','개인 욕실','외부 대형 이중창','여성 전용'] },
-  { key:'xl', name:'510호', en:'5F 510', price:85, rooms:'5층 510호', badge:'5층', count:10,
-    desc:'5층 510호예요. 약 4평 원룸형으로 개인 욕실과 외부 대형 이중창이 있어요.',
-    points:['약 4평 원룸형','개인 욕실','외부 대형 이중창','여성 전용'] }
+  { key:'s', name:'401~404 · 501~504호', type:'S', en:'4F 401–404 · 5F 501–504', price:78, rooms:'4층 401~404호 · 5층 501~504호', badge:'4·5층', count:17,
+    desc:'S 타입 — 4층 401~404호와 5층 501~504호예요. 약 3평 원룸형으로 개인 욕실과 외부 대형 이중창이 있어요.',
+    points:['S 타입','약 3평 원룸형','개인 욕실','외부 대형 이중창','여성 전용'] },
+  { key:'m', name:'405~407 · 505~509호', type:'M', en:'4F 405–407 · 5F 505–509', price:80, rooms:'4층 405~407호 · 5층 505~509호', badge:'4·5층', count:14,
+    desc:'M 타입 — 4층 405~407호와 5층 505~509호예요. 약 3평 원룸형으로 개인 욕실과 외부 대형 이중창이 있어요. 창이 2개인 방도 있어요.',
+    points:['M 타입','약 3평 원룸형','개인 욕실','외부 대형 이중창','여성 전용'] },
+  { key:'l', name:'408 · 409호', type:'L', en:'4F 408–409', price:83, rooms:'4층 408 · 409호', badge:'4층', count:11,
+    desc:'L 타입 — 4층 408·409호예요. 약 3.5평 원룸형으로 개인 욕실과 외부 대형 이중창이 있어요.',
+    points:['L 타입','약 3.5평 원룸형','개인 욕실','외부 대형 이중창','여성 전용'] },
+  { key:'xl', name:'510호', type:'XL', en:'5F 510', price:85, rooms:'5층 510호', badge:'5층', count:10,
+    desc:'XL 타입 — 5층 510호예요. 약 4평 원룸형으로 개인 욕실과 외부 대형 이중창이 있어요.',
+    points:['XL 타입','약 4평 원룸형','개인 욕실','외부 대형 이중창','여성 전용'] }
 ];
+const ROOM_EN = {
+  s:{ name:'Rooms 401–404, 501–504', rooms:'4F 401–404 · 5F 501–504', badge:'4F · 5F', price:'780,000',
+      desc:'Type S — 4F rooms 401–404 and 5F rooms 501–504. An approx. 3 pyeong (~9.9 m²) studio with a private bathroom and a large exterior double-glazed window.',
+      points:['Type S','Approx. 3 pyeong studio','Private bathroom','Large exterior double-glazed window','Women only'] },
+  m:{ name:'Rooms 405–407, 505–509', rooms:'4F 405–407 · 5F 505–509', badge:'4F · 5F', price:'800,000',
+      desc:'Type M — 4F rooms 405–407 and 5F rooms 505–509. An approx. 3 pyeong (~9.9 m²) studio with a private bathroom and a large exterior double-glazed window. Some rooms have two windows.',
+      points:['Type M','Approx. 3 pyeong studio','Private bathroom','Large exterior double-glazed window','Women only'] },
+  l:{ name:'Rooms 408–409', rooms:'4F 408 · 409', badge:'4F', price:'830,000',
+      desc:'Type L — 4F rooms 408 and 409. An approx. 3.5 pyeong (~11.6 m²) studio with a private bathroom and a large exterior double-glazed window.',
+      points:['Type L','Approx. 3.5 pyeong studio','Private bathroom','Large exterior double-glazed window','Women only'] },
+  xl:{ name:'Room 510', rooms:'5F 510', badge:'5F', price:'850,000',
+      desc:'Type XL — 5F room 510. An approx. 4 pyeong (~13.2 m²) studio with a private bathroom and a large exterior double-glazed window.',
+      points:['Type XL','Approx. 4 pyeong studio','Private bathroom','Large exterior double-glazed window','Women only'] }
+};
 const COMMON = [
   [1,'4층 공용 주방'], [2,'주방 · 커피머신·밥솥'], [3,'싱크대'], [4,'공용냉장고 · 계란 무료 제공'],
   [5,'세탁실 · 드럼세탁기·건조기'], [6,'복도'], [7,'창가 복도'], [8,'객실 디지털 도어락'],
   [9,'공용냉장고·주방']
 ];
+const COMMON_EN = {
+  1:'4F shared kitchen', 2:'Kitchen · coffee machine & rice cooker', 3:'Sink', 4:'Shared fridge · free eggs',
+  5:'Laundry room · drum washer & dryer', 6:'Corridor', 7:'Corridor by the window', 8:'Room digital door lock',
+  9:'Shared fridge · kitchen'
+};
+const EN = {
+  doc_title:'Seoul-Home Sinchon | Women-only Goshiwon · Private Bathroom & Large Window',
+  doc_desc:'4–5F, 63 Myeongmul-gil, Seodaemun-gu, Seoul. Women-only goshiwon Seoul-Home in Sinchon: every room has a private bathroom and a large exterior double-glazed window. Minimum contract 2 months; 1-month and weekly stays by individual consultation. Foreigners welcome. KRW 780,000–850,000 per month. Yonsei 3 min · Ewha 5 min · Sogang 10 min.',
+  brand_home:'Seoul-Home Sinchon home',
+  logo_alt:'Seoul-Home Sinchon logo',
+  brand_sub:'Sinchon Seoul-Home',
+  nav_label:'Main menu',
+  nav_rooms:'Rooms', nav_options:'Options', nav_common:'Common areas', nav_faq:'FAQ', nav_location:'Location',
+  cta_kakao:'KakaoTalk', cta_talk:'Naver TalkTalk',
+  hero_alt:'Seoul-Home room interior — a room with a bright window, bed and desk',
+  hero_tag:'63 Myeongmul-gil, Seodaemun-gu, Seoul · 4–5F (Changcheon-dong 2-80)',
+  hero_title:'Women-only goshiwon,<br>Seoul-Home Sinchon',
+  hero_price:'From <b>KRW 780,000</b>/mo · Min. 2 months',
+  hero_desc:'A women-only studio-style goshiwon in Sinchon where every room has a large exterior double-glazed window and a private bathroom. The minimum contract is 2 months; 1-month and weekly stays are available by individual consultation. Close to Yonsei, Ewha and Sogang universities, and foreigners are welcome.',
+  chip_women:'Women only', chip_window:'Large exterior double-glazed window in every room', chip_min2:'Minimum 2 months', chip_flexible:'1-month & weekly stays by consultation', chip_foreign:'Foreigners welcome',
+  hero_btn_rooms:'View rooms', hero_btn_kakao:'Check availability on KakaoTalk', hero_btn_talk:'Naver TalkTalk',
+  rooms_h2:'S · M · L · XL types — approx. 3 to 4 pyeong studios',
+  rooms_lead:'Rooms 401–409 (4th floor) and 501–510 (5th floor). Rooms come in four types — S, M, L and XL: Type S (rooms 401–404 · 501–504) and Type M (405–407 · 505–509) are approx. 3 pyeong, Type L (408–409) is approx. 3.5 pyeong and Type XL (510) is approx. 4 pyeong. Every room has a private bathroom and a large exterior double-glazed window looking straight outside. Rates vary by room number. The minimum contract is 2 months; 1-month and weekly stays are available by individual consultation.',
+  rooms_note:'※ Photos show actual rooms from 401–404 · 501–504, 405–407 · 505–509, 408 · 409 and 510. Bedding and props in the photos are for staging; rooms are handed over with all basic furniture and appliances in place.',
+  inc_h3:'What is included<br>in your rent',
+  inc_1:'Electricity · water · gas', inc_2:'Internet · Wi-Fi', inc_3:'Shared drum washer · dryer',
+  inc_4:'Rice · ramen · coffee', inc_5:'Free eggs', inc_6:'Private bathroom',
+  inc_7:'Large exterior double-glazed window', inc_8:'Individual A/C · wall-mounted TV', inc_9:'Minimum 2 months',
+  inc_note:'Monthly rent is KRW 780,000–850,000 depending on the room, deposit KRW 300,000–500,000, and move-out cleaning KRW 50,000.<br>The minimum contract is 2 months; 1-month and weekly stays are available by individual consultation. (As of December 2026)',
+  opt_h2:'Standard amenities in every room',
+  opt_lead:'Every room comes with basic furniture and appliances. An approx. 3–4 pyeong studio layout, a private bathroom and a large exterior double-glazed window are standard in every room.',
+  opt_b1:'Private bathroom', opt_s1:'Inside your room — no shared shower',
+  opt_b2:'Large exterior double-glazed window', opt_s2:'Exterior window in every room · some rooms have two',
+  opt_b3:'Individual air conditioner', opt_s3:'Adjusted separately in each room',
+  opt_b4:'Wall-mounted TV', opt_s4:'Included in every room',
+  opt_b5:'Refrigerator', opt_s5:'Included in every room',
+  opt_b6:'Microwave', opt_s6:'Included in every room',
+  opt_b7:'Desk & chair', opt_s7:'Desk for study and work',
+  opt_b8:'Bed', opt_s8:'Included in every room',
+  opt_b9:'Digital door lock', opt_s9:'Double locks at floor entrance and room',
+  opt_b10:'24h CCTV', opt_s10:'Shared areas monitored',
+  opt_b11:'ALC brick soundproofing', opt_s11:'Soundproof construction',
+  opt_b12:'Free Wi-Fi', opt_s12:'Internet included',
+  opt_chip1:'Approx. 3–4 pyeong studio', opt_chip2:'Women only', opt_chip3:'Residents only on 4F–5F', opt_chip4:'Large double-glazed windows', opt_chip5:'Private bathroom',
+  opt_note:'※ Bedding and props in the photos are for staging. Rooms are handed over clean with all basic furniture and appliances.',
+  why_h2:'Why Seoul-Home',
+  why1_h:'Women only', why1_p:'Entry and overnight stays by outside visitors (especially men) are restricted. Floors 4 and 5 are used exclusively by residents.',
+  why2_h:'Large exterior double-glazed window in every room', why2_p:'All 19 rooms have a large double-glazed window opening to the outside, giving good daylight and ventilation. Some rooms have two windows.',
+  why3_h:'Private bathroom in every room', why3_p:'Every room has its own private bathroom — there is no shared shower room.',
+  why4_h:'Minimum 2 months · Foreigners welcome', why4_p:'The minimum stay is 2 months; 1-month and weekly stays are available by individual consultation. International students and residents are welcome, and we assist in English.',
+  why5_h:'Yonsei 3 min · Ewha 5 min · Sogang 10 min', why5_p:'On the main road in Sinchon, a 3-minute walk to Yonsei University, 5 minutes to Ewha Womans University and 10 minutes to Sogang University. There are no bars or karaoke venues nearby, so the area is quiet.',
+  why6_h:'Free laundry & drying · free eggs · rice, ramen & coffee', why6_p:'Use the drum washers and dryers in the shared laundry room free of charge, and enjoy free rice, ramen and coffee in the shared kitchen. Eggs from the shared fridge are provided free.',
+  common_h2:'Shared spaces',
+  common_lead:'Free rice, ramen and coffee in the 4th-floor shared kitchen. Eggs from the shared fridge are provided free. The drum washers and dryers in the shared laundry room are free too.',
+  cf_1:'4F shared kitchen', cf_2:'Free drum washer · dryer', cf_3:'Rice · ramen', cf_4:'Free eggs', cf_5:'Coffee',
+  cf_6:'Water purifier · shared fridge', cf_7:'24h CCTV', cf_8:'Double locks (floor entrance & room)',
+  common_note:'※ The shared kitchen is on the 4th floor. There is no separate kitchen on the 5th floor, so 5F residents use the 4F kitchen.',
+  faq_h2:'Frequently asked questions',
+  faq1_q:'How much is the monthly rent and deposit?',
+  faq1_a:'<ul><li>Monthly rent by type: Type S (rooms 401–404 · 501–504) KRW 780,000, Type M (405–407 · 505–509) KRW 800,000, Type L (408–409) KRW 830,000, Type XL (510) KRW 850,000.</li><li>Deposit KRW 300,000–500,000, and a move-out cleaning fee of KRW 50,000.</li><li>The minimum contract is 2 months; 1-month and weekly stays are available by individual consultation. Please also ask about maintenance fee terms. (As of December 2026)</li></ul>',
+  faq2_q:'Is there a bathroom and shower inside the room?',
+  faq2_a:'<ul><li>Every room has a private bathroom. There is no shared shower room.</li></ul>',
+  faq3_q:'Can I stay for just one month?',
+  faq3_a:'<ul><li>The minimum contract term is 2 months. 1-month and weekly stays are available by individual consultation.</li><li>Many residents are language-school students, interns, trainees, or waiting for a dormitory place.</li></ul>',
+  faq4_q:'Does every room have a window?',
+  faq4_a:'<ul><li>Yes — every room at Seoul-Home has an exterior window. They are large double-glazed windows opening to the outside for daylight and ventilation, and some rooms have two windows.</li></ul>',
+  faq5_q:'How long does it take to reach Yonsei, Ewha Womans and Sogang universities?',
+  faq5_a:'<ul><li>On foot: Yonsei University 3 min, Ewha Womans University 5 min, Sogang University 10 min.</li></ul>',
+  faq6_q:'Is it safe?',
+  faq6_a:'<ul><li>It is women only, and floors 4–5 are used exclusively by residents.</li><li>There are digital door locks at the floor entrance and each room for double security, and shared areas are monitored by 24h CCTV.</li><li>It is on the main road, so the area is well lit even when you return late.</li></ul>',
+  faq7_q:'Can friends or family visit my room?',
+  faq7_a:'<ul><li>For the safety of residents, entry and overnight stays by outside visitors (especially men) are restricted.</li></ul>',
+  faq8_q:'Are foreigners welcome?',
+  faq8_a:'<ul><li>Yes. Students from many countries live here, and we assist in English.</li></ul>',
+  faq9_q:'Is there an elevator or parking?',
+  faq9_a:'<ul><li>There is no elevator and no parking.</li></ul>',
+  faq10_q:'Are eggs provided free?',
+  faq10_a:'<ul><li>Yes. Eggs from the shared fridge are provided free. Rice, ramen and coffee in the shared kitchen are also free.</li></ul>',
+  faq11_q:'Is a room available?',
+  faq11_a:'<ul><li>Rooms fill up quickly. Please ask about current availability via Naver TalkTalk, KakaoTalk or phone 070-8098-3061.</li></ul>',
+  loc_h2:'Location & Directions',
+  loc_dt_addr:'Address', loc_addr:'4–5F, 63 Myeongmul-gil, Seodaemun-gu, Seoul', loc_addr_s:'Changcheon-dong 2-80 · 4–5F of the Myeongnyun Jinsa Galbi building',
+  loc_dt_phone:'Phone', loc_phone_s:'Available via Naver TalkTalk, KakaoTalk and WhatsApp',
+  loc_dt_walk:'Walk', loc_walk:'Yonsei <b>3 min</b> · Ewha <b>5 min</b> · Sogang <b>10 min</b>',
+  loc_dt_note:'Note', loc_note:'No elevator and no parking.',
+  loc_btn_naver:'Naver Map', loc_btn_kakao:'KakaoMap', loc_btn_copy:'Copy address',
+  loc_photo_alt:'Seoul-Home corridor by the window — daylight coming in from outside',
+  final_h2:'Check available rooms now',
+  final_p:'Tell us your move-in date and we will get back to you quickly and accurately.',
+  final_talk:'Naver TalkTalk', final_kakao:'KakaoTalk', final_call:'Call us',
+  foot_addr:'4–5F, 63 Myeongmul-gil, Seodaemun-gu, Seoul (Changcheon-dong 2-80)',
+  foot_rep:'Representative Jeong Ji-yeon · Business registration no. 660-12-02161',
+  foot_phone:'Phone 070-8098-3061',
+  sns_talk:'Naver TalkTalk', sns_kakao_ch:'KakaoTalk Channel', sns_kakao_open:'KakaoTalk Open Chat',
+  sns_blog:'Naver Blog', sns_insta:'Instagram', sns_wa:'WhatsApp', sns_place:'Naver Place', sns_gobang:'Gobang',
+  foot_copy:'© 2026 Seoul-Home, women-only goshiwon in Sinchon. All rights reserved.',
+  dock_call:'Call', dock_kakao:'KakaoTalk', dock_talk:'Naver TalkTalk',
+  lb_close:'Close', lb_prev:'Previous', lb_next:'Next'
+};
 const pad = n => String(n).padStart(2,'0');
+const LANG_KEY = 'seoulhome-lang';
+let LANG = 'ko';
+let started = false;
+const T = (ko, en) => (LANG === 'en' ? en : ko);
+
+const list = document.getElementById('roomList');
+const cm = document.getElementById('cmGrid');
+
+function roomFields(r){
+  if (LANG === 'en') {
+    const e = ROOM_EN[r.key] || {};
+    return {
+      name:e.name || r.name, rooms:e.rooms || r.rooms, badge:e.badge || r.badge, price:e.price || r.price,
+      desc:e.desc || r.desc, points:e.points || r.points,
+      title:'Type ' + r.type, fullTitle:'Type ' + r.type + ' · ' + (e.name || r.name),
+      unit:' KRW / month', small:'Deposit from KRW 300,000 · Min. 2 months'
+    };
+  }
+  return {
+    name:r.name, rooms:r.rooms, badge:r.badge, price:r.price, desc:r.desc, points:r.points,
+    title:r.type + ' 타입', fullTitle:r.type + ' 타입 · ' + r.name,
+    unit:'만원 / 월', small:'보증금 30만 원부터 · 기본 2개월부터'
+  };
+}
 
 // rooms
-const list = document.getElementById('roomList');
-ROOMS.forEach((r,ri) => {
-  const slides = Array.from({length:r.count},(_,i)=>`<button type="button" data-i="${i}" aria-label="${r.name} 사진 ${i+1} 크게 보기"><img src="assets/room-${r.key}-${pad(i+1)}-800.jpg" alt="${r.name} 사진 ${i+1}" ${i>0||ri>0?'loading="lazy"':''}></button>`).join('');
-  const el = document.createElement('article');
-  el.className = 'room reveal';
-  el.innerHTML = `
-    <div class="slider">
-      <div class="track">${slides}</div>
-      <span class="badge">${r.badge}</span>
-      <span class="count"><b class="cur">1</b> / ${r.count}</span>
-      <button class="arrow prev" type="button" aria-label="이전 사진">‹</button>
-      <button class="arrow next" type="button" aria-label="다음 사진">›</button>
-    </div>
-    <div class="room-body">
-      <div class="room-top">
-        <div><div class="en">${r.en}</div><h3>${r.name}</h3><div class="rooms-line">${r.rooms}</div></div>
-        <div class="price"><b>${r.price}</b><span>만원 / 월</span><small>보증금 30만 원부터 · 기본 2개월부터</small></div>
+function renderRooms(){
+  list.innerHTML = '';
+  ROOMS.forEach((r,ri) => {
+    const f = roomFields(r);
+    const slides = Array.from({length:r.count},(_,i)=>`<button type="button" data-i="${i}" aria-label="${f.fullTitle} ${T('사진','photo')} ${i+1} ${T('크게 보기','— view larger')}"><img src="assets/room-${r.key}-${pad(i+1)}-800.jpg" alt="${f.fullTitle} ${T('사진','photo')} ${i+1}" ${i>0||ri>0?'loading="lazy"':''}></button>`).join('');
+    const el = document.createElement('article');
+    el.className = 'room reveal' + (started ? ' in' : '');
+    el.innerHTML = `
+      <div class="slider">
+        <div class="track">${slides}</div>
+        <span class="badge">${f.badge}</span>
+        <span class="count"><b class="cur">1</b> / ${r.count}</span>
+        <button class="arrow prev" type="button" aria-label="${T('이전 사진','Previous photo')}">‹</button>
+        <button class="arrow next" type="button" aria-label="${T('다음 사진','Next photo')}">›</button>
       </div>
-      <p class="desc">${r.desc}</p>
-      <ul class="points">${r.points.map(p=>`<li>${p}</li>`).join('')}</ul>
-      <div class="room-actions">
-        <button class="btn btn-line" type="button" data-open>사진 보기</button>
-        <a class="btn btn-kakao" href="${KAKAO}" target="_blank" rel="noopener">카톡 문의</a>
-        <a class="btn btn-talk" href="${TALK}" target="_blank" rel="noopener">톡톡 문의</a>
-      </div>
-    </div>`;
-  list.appendChild(el);
-  const track = el.querySelector('.track'), cur = el.querySelector('.cur');
-  const imgs = Array.from({length:r.count},(_,i)=>[`assets/room-${r.key}-${pad(i+1)}-full.jpg`, `${r.name} 사진 ${i+1}`]);
-  track.addEventListener('scroll', () => { cur.textContent = Math.round(track.scrollLeft / track.clientWidth) + 1; }, {passive:true});
-  el.querySelector('.prev').onclick = () => track.scrollBy({left:-track.clientWidth, behavior:'smooth'});
-  el.querySelector('.next').onclick = () => track.scrollBy({left: track.clientWidth, behavior:'smooth'});
-  track.querySelectorAll('button').forEach(b => b.onclick = () => openLB(r.name, imgs, +b.dataset.i));
-  el.querySelector('[data-open]').onclick = () => openLB(r.name, imgs, 0);
-});
+      <div class="room-body">
+        <div class="room-top">
+          <div><div class="en">TYPE ${r.type} · ${r.en}</div><h3>${f.title}</h3><div class="rooms-line">${f.rooms}</div></div>
+          <div class="price"><b>${f.price}</b><span>${f.unit}</span><small>${f.small}</small></div>
+        </div>
+        <p class="desc">${f.desc}</p>
+        <ul class="points">${f.points.map(p=>`<li>${p}</li>`).join('')}</ul>
+        <div class="room-actions">
+          <button class="btn btn-line" type="button" data-open>${T('사진 보기','View photos')}</button>
+          <a class="btn btn-kakao" href="${KAKAO}" target="_blank" rel="noopener">${T('카톡 문의','KakaoTalk')}</a>
+          <a class="btn btn-talk" href="${TALK}" target="_blank" rel="noopener">${T('톡톡 문의','Naver TalkTalk')}</a>
+        </div>
+      </div>`;
+    list.appendChild(el);
+    const track = el.querySelector('.track'), cur = el.querySelector('.cur');
+    const imgs = Array.from({length:r.count},(_,i)=>[`assets/room-${r.key}-${pad(i+1)}-full.jpg`, `${f.fullTitle} ${T('사진','photo')} ${i+1}`]);
+    track.addEventListener('scroll', () => { cur.textContent = Math.round(track.scrollLeft / track.clientWidth) + 1; }, {passive:true});
+    el.querySelector('.prev').onclick = () => track.scrollBy({left:-track.clientWidth, behavior:'smooth'});
+    el.querySelector('.next').onclick = () => track.scrollBy({left: track.clientWidth, behavior:'smooth'});
+    track.querySelectorAll('button').forEach(b => b.onclick = () => openLB(f.fullTitle, imgs, +b.dataset.i));
+    el.querySelector('[data-open]').onclick = () => openLB(f.fullTitle, imgs, 0);
+  });
+}
 
 // common
-const cm = document.getElementById('cmGrid');
-const cmImgs = COMMON.map(([n,t]) => [`assets/common-${pad(n)}-full.jpg`, t]);
-COMMON.forEach(([n,t], i) => {
-  const b = document.createElement('button'); b.type='button';
-  b.innerHTML = `<img src="assets/common-${pad(n)}-800.jpg" alt="${t}" loading="lazy"><span>${t}</span>`;
-  b.onclick = () => openLB('공용시설', cmImgs, i);
-  cm.appendChild(b);
-});
+function renderCommon(){
+  cm.innerHTML = '';
+  const cmImgs = COMMON.map(([n,t]) => [`assets/common-${pad(n)}-full.jpg`, LANG === 'en' ? (COMMON_EN[n] || t) : t]);
+  COMMON.forEach(([n,t], i) => {
+    const label = LANG === 'en' ? (COMMON_EN[n] || t) : t;
+    const b = document.createElement('button'); b.type='button';
+    b.innerHTML = `<img src="assets/common-${pad(n)}-800.jpg" alt="${label}" loading="lazy"><span>${label}</span>`;
+    b.onclick = () => openLB(T('공용시설','Shared spaces'), cmImgs, i);
+    cm.appendChild(b);
+  });
+}
 
 // lightbox
 const lb = document.getElementById('lb'), lbTrack = document.getElementById('lbTrack');
@@ -634,16 +808,80 @@ document.getElementById('lbNext').onclick = () => lbTrack.scrollBy({left: lbTrac
 document.addEventListener('keydown', e => { if(!lb.classList.contains('open')) return;
   if(e.key==='Escape') closeLB(); if(e.key==='ArrowRight') lbTrack.scrollBy({left:lbTrack.clientWidth}); if(e.key==='ArrowLeft') lbTrack.scrollBy({left:-lbTrack.clientWidth}); });
 
+// i18n (KR/EN)
+const i18nNodes = [];
+function collectI18n(){
+  document.querySelectorAll('[data-i18n],[data-i18n-html]').forEach(el => i18nNodes.push({
+    el,
+    key: el.hasAttribute('data-i18n-html') ? el.getAttribute('data-i18n-html') : el.getAttribute('data-i18n'),
+    ko: el.innerHTML, html: el.hasAttribute('data-i18n-html')
+  }));
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => i18nNodes.push({el, attr:'aria-label', key: el.getAttribute('data-i18n-aria'), ko: el.getAttribute('aria-label')}));
+  document.querySelectorAll('[data-i18n-alt]').forEach(el => i18nNodes.push({el, attr:'alt', key: el.getAttribute('data-i18n-alt'), ko: el.getAttribute('alt')}));
+}
+function applyStatic(){
+  i18nNodes.forEach(n => {
+    const en = EN[n.key];
+    const v = LANG === 'en' ? (en !== undefined ? en : n.ko) : n.ko;
+    if (n.attr) n.el.setAttribute(n.attr, v);
+    else if (LANG === 'en' && !n.html) n.el.textContent = v;
+    else n.el.innerHTML = v;
+  });
+}
+let KO_TITLE = '', KO_DESC = '';
+function applyLang(l, save){
+  LANG = l === 'en' ? 'en' : 'ko';
+  document.documentElement.lang = LANG;
+  document.documentElement.classList.toggle('i18n-en', LANG === 'en');
+  document.title = LANG === 'en' ? EN.doc_title : KO_TITLE;
+  const md = document.querySelector('meta[name="description"]');
+  if (md) md.setAttribute('content', LANG === 'en' ? EN.doc_desc : KO_DESC);
+  applyStatic();
+  renderRooms(); renderCommon();
+  document.querySelectorAll('.lang-switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === LANG)));
+  if (lb.classList.contains('open')) closeLB();
+  if (save){
+    try { localStorage.setItem(LANG_KEY, LANG); } catch(_) {}
+    try {
+      const u = new URL(location.href);
+      if (LANG === 'en') u.searchParams.set('lang','en'); else u.searchParams.delete('lang');
+      history.replaceState(null, '', u.toString());
+    } catch(_) {}
+  }
+}
+function initialLang(){
+  try {
+    const q = new URLSearchParams(location.search).get('lang');
+    if (q === 'en' || q === 'ko') return q;
+    const s = localStorage.getItem(LANG_KEY);
+    if (s === 'en' || s === 'ko') return s;
+  } catch(_) {}
+  return 'ko';
+}
+
+// init
+KO_TITLE = document.title;
+const metaDesc = document.querySelector('meta[name="description"]');
+KO_DESC = metaDesc ? metaDesc.getAttribute('content') : '';
+collectI18n();
+applyLang(initialLang(), false);
+document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => {
+  if (b.dataset.lang !== LANG) applyLang(b.dataset.lang, true);
+}));
+
 // header + reveal + copy
 const hdr = document.getElementById('hdr');
 addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 20), {passive:true});
 const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+started = true;
 document.getElementById('copyAddr').onclick = async (e) => {
+  const btn = e.currentTarget;
   const txt = '서울특별시 서대문구 명물길 63 4~5층';
   try { await navigator.clipboard.writeText(txt); }
   catch(_) { const t=document.createElement('textarea'); t.value=txt; document.body.appendChild(t); t.select(); try{document.execCommand('copy');}catch(__){} t.remove(); }
-  e.target.textContent='복사됐어요'; setTimeout(()=>e.target.textContent='주소 복사',1500);
+  btn.textContent = T('복사됐어요','Copied!');
+  setTimeout(() => { btn.textContent = T('주소 복사','Copy address'); }, 1500);
 };
 </script>
 </body>
