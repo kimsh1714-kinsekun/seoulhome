@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://seoulhome.co.kr/">
+<meta name="theme-color" content="#f8f4ee">
+<title>페이지를 찾을 수 없습니다 — 신촌 서울의집</title>
+<style>
+  :root{--bg:#f8f4ee;--paper:#fff;--ink:#211d1a;--ink-2:#5f564e;--line:#e8e0d6;--wood:#a8675a;--accent:#2e2422;--kakao:#fee500;--talk:#03c75a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;letter-spacing:-.01em;word-break:keep-all;display:flex;align-items:center;justify-content:center;min-height:100svh;padding:28px 20px}
+  main{width:100%;max-width:440px;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:24px;box-shadow:0 10px 30px rgba(45,30,20,.08);padding:36px 26px 32px}
+  img.mark{width:64px;height:64px;border-radius:16px;display:block;margin:0 auto 18px;border:1px solid var(--line);background:#fff;object-fit:cover}
+  .eyebrow{font-size:12px;font-weight:800;letter-spacing:.18em;color:var(--wood);text-transform:uppercase}
+  h1{font-size:clamp(22px,6vw,28px);line-height:1.3;font-weight:800;letter-spacing:-.03em;margin:8px 0 10px}
+  p{font-size:15px;color:var(--ink-2)}
+  p.sub{font-size:13.5px;color:#938a80;margin-top:6px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 22px;border-radius:14px;font-weight:700;font-size:15.5px;background:var(--accent);color:#fff;text-decoration:none;margin-top:22px}
+  .btn:active{transform:scale(.98)}
+  .meta{margin-top:18px;font-size:12.5px;color:#938a80}
+</style>
+<script>
+  /* GitHub Pages 커스텀 404: 옛 아임웹(Imweb) 주소를 살아 있는 사이트로 보낸다.
+     - /1vxcmbdb (네이버에 'MegaStay Hwagok (Branch2)'로 색인된 www.seoulhome.co.kr 옛 주소) → 메가스테이 화곡
+     - 그 밖의 없는 주소 → 서울의집 메인
+     참고: 정적 404.html 이므로 아래 <meta http-equiv="refresh">는 JS가 꺼졌을 때의 보조 수단이다. */
+  (function () {
+    var path = location.pathname.toLowerCase();
+    if (path.indexOf('1vxcmbdb') !== -1) {
+      window.location.replace('https://megastayhg.co.kr/');
+    } else {
+      window.location.replace('https://seoulhome.co.kr/');
+    }
+  })();
+</script>
+<meta http-equiv="refresh" content="0; url=https://seoulhome.co.kr/">
+</head>
+<body>
+<main>
+  <img class="mark" src="https://seoulhome.co.kr/assets/logo.png" width="64" height="64" alt="신촌 서울의집 로고">
+  <span class="eyebrow">404 · Not Found</span>
+  <h1>페이지를 찾을 수 없습니다</h1>
+  <p>주소가 바뀌었거나 삭제된 페이지예요.<br>잠시 후 서울의집 메인 페이지로 이동합니다.</p>
+  <p class="sub" id="subNote">바로 이동하지 않으면 아래 버튼을 눌러 주세요.</p>
+  <a class="btn" id="homeLink" href="https://seoulhome.co.kr/">서울의집 메인으로 이동</a>
+  <p class="meta">신촌 여성전용 고시원 서울의집 · seoulhome.co.kr</p>
+</main>
+<script>
+  (function () {
+    var path = location.pathname.toLowerCase();
+    if (path.indexOf('1vxcmbdb') !== -1) {
+      var a = document.getElementById('homeLink');
+      if (a) { a.href = 'https://megastayhg.co.kr/'; a.textContent = '메가스테이 화곡으로 이동'; }
+      var n = document.getElementById('subNote');
+      if (n) { n.textContent = '이 주소는 메가스테이 화곡으로 옮겨졌어요. 잠시 후 메가스테이 화곡으로 이동합니다.'; }
+    }
+  })();
+</script>
+</body>
+</html>
