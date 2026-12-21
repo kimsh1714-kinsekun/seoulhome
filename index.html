@@ -75,8 +75,9 @@
 
   /* hero — 최종 포스터 배너(자르지 않고 100% 표시) + 아래 안내 밴드 (2026-12-21) */
   .hero{position:relative;padding:0}
-  .hero-poster{background:#342a27;line-height:0}
-  .hero-poster img{width:100%;max-width:1440px;height:auto;margin:0 auto}
+  .hero-poster{position:relative;background:#342a27;line-height:0;overflow:hidden}
+  .hero-poster::before{content:"";position:absolute;inset:-48px;background:url(assets/hero-poster-1600.jpg) center/cover;filter:blur(30px) brightness(.6) saturate(.95)}
+  .hero-poster img{position:relative;width:100%;max-width:1440px;height:auto;margin:0 auto}
   .hero-band{background:#2e2422;color:#f4ece5;padding:24px 0 28px}
   .hero-band .wrap{display:grid;gap:18px}
   .hero-titlecol,.hero-ctacol{min-width:0}
