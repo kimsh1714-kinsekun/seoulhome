@@ -337,6 +337,14 @@
   html.i18n-en .hero-copy h1{font-size:clamp(32px,8.2vw,56px);letter-spacing:-.025em}
   html.i18n-en .hero-price{font-size:16px}
   html.i18n-en .hero-price b{font-size:18px}
+  /* 모바일 영문: 문구가 길어 하단 오버레이가 두꺼워지므로 폰 폭에서만 압축해 모델 얼굴·상반신 위를 비운다 (2026-12-21) */
+  @media (max-width:759px){
+    html.i18n-en .hero-copy h1{font-size:clamp(27px,7.4vw,32px);letter-spacing:-.02em}
+    html.i18n-en .hero-copy .tag{font-size:12px;padding:5px 10px}
+    html.i18n-en .hero-copy .chips{gap:5px;margin-top:12px}
+    html.i18n-en .hero-copy .chip{font-size:11px;padding:5px 8px}
+    html.i18n-en .hero-copy .hero-btns{margin-top:16px}
+  }
   html.i18n-en .why h3{letter-spacing:-.02em}
   @media (min-width:760px){html.i18n-en .room h3{font-size:22px}html.i18n-en .price b{font-size:24px}}
 </style>
