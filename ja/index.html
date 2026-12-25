@@ -177,6 +177,42 @@ footer .foot-langs a[aria-current]{color:#fff;background:var(--accent);border-co
 @media(min-width:960px) and (max-width:1040px){nav.nav{gap:10px}.brand small{display:none}}
 @media(max-width:359px){nav.langs a{font-size:10px;padding:4px 3px}.btn{font-size:13px;padding:7px 10px}}
 
+  /* 2026-12-26: 자매지점(메가스테이 화곡) 안내 */
+  .sister-lead{max-width:780px}
+  .sister-grid{display:grid;gap:14px;margin-top:28px}
+  .sister-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 22px 20px;box-shadow:var(--shadow)}
+  .sister-card h3{font-size:18px;line-height:1.4;margin-bottom:8px}
+  .sister-from{font-size:14.5px;color:var(--ink-2);margin:0 0 14px}
+  .sister-from b{color:var(--ink)}
+  .sister-bus{list-style:none;display:grid;gap:8px;margin:0}
+  .sister-bus li{display:grid;grid-template-columns:104px 1fr;gap:10px;align-items:baseline;padding:10px 12px;border-radius:12px;background:var(--bg);border:1px solid var(--line);font-size:14px;color:var(--ink-2);line-height:1.5}
+  .sister-bus li b{font-size:14.5px;color:var(--ink)}
+  .sister-note{font-size:12.5px;color:var(--ink-3);line-height:1.55;margin-top:12px}
+  .sister-table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:6px;font-size:14px}
+  .sister-table .sc-a{width:23%}.sister-table .sc-b{width:34%}.sister-table .sc-c{width:43%}
+  .sister-table th,.sister-table td{padding:11px 8px;text-align:left;vertical-align:middle;border-top:1px solid var(--line);overflow-wrap:anywhere;word-break:normal}
+  .sister-table thead th{border-top:0;padding-top:4px;font-size:12.5px;font-weight:700;color:var(--ink-3);line-height:1.4}
+  .sister-table tbody th{font-weight:700;color:var(--ink)}
+  .sister-table td b{display:block;font-size:15px;color:var(--ink)}
+  .sister-table .s-sub{display:block;font-size:12px;color:var(--ink-3);margin-top:1px}
+  .sister-cta{margin-top:22px}
+  .sister-btn{background:var(--accent);color:#fff;white-space:normal;text-align:center}
+  .sister-btn:hover{background:var(--wood-d)}
+  @media (min-width:860px){.sister-grid{grid-template-columns:1fr 1.18fr;gap:18px;align-items:stretch}}
+  @media (max-width:640px){
+    .sister-card{padding:18px 16px 16px;border-radius:16px}
+    .sister-bus li{grid-template-columns:78px 1fr;gap:8px;padding:9px 10px;font-size:13px}
+    .sister-bus li b{font-size:13.5px}
+    .sister-table,.sister-table tbody,.sister-table tr,.sister-table th,.sister-table td{display:block;width:auto}
+    .sister-table colgroup,.sister-table thead{display:none}
+    .sister-table tr{border-top:1px solid var(--line);padding:11px 0}
+    .sister-table tr:first-child{border-top:0;padding-top:2px}
+    .sister-table tbody th{padding:0 0 5px;border:0;font-size:15px}
+    .sister-table td{border:0;padding:2px 0;font-size:13.5px}
+    .sister-table td::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:700;color:var(--ink-3);line-height:1.4}
+    .sister-table td b{display:inline;font-size:14.5px}
+    .sister-table .s-sub{display:inline;margin-left:4px}
+  }
 </style>
 </head>
 <body>
@@ -312,6 +348,42 @@ footer .foot-langs a[aria-current]{color:#fff;background:var(--accent);border-co
     <h2>館内ルール・ご案内</h2>
     <div class="note-grid">
       <div class="note-card"><h3>女性専用</h3><p>外部の方（特に男性）の立入・宿泊は制限されています。4〜5階は入居者専用です。</p></div><div class="note-card"><h3>安全</h3><p>フロア入口と各客室のデジタルドアロックで二重に施錠し、共用部は24時間CCTVで管理しています。</p></div><div class="note-card"><h3>契約</h3><p>基本2か月から。1か月・週単位は個別にご相談ください。</p></div><div class="note-card"><h3>英語でのお問い合わせ</h3><p>国籍・年齢・滞在目的・連絡先・滞在予定期間・入居希望日をお知らせください。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="sister">
+  <div class="wrap">
+    <span class="eyebrow">姉妹物件 · ファゴク</span>
+    <h2>新村が満室・ご予算がご心配なときは —<br>同じ運営の姉妹物件、メガステイ・ファゴク</h2>
+    <p class="lead sister-lead">メガステイ・ファゴクはソウルホームと同じ運営者が運営する姉妹物件です。ソウル江西区コムダルレ路236の2階（ファゴク洞）にあり、建物のすぐ前のバス停から<strong>乗り換えなしのバス1本</strong>で新村の各キャンパスへ行けます。</p>
+    <div class="sister-grid">
+      <div class="sister-card reveal">
+        <h3>乗り換えなしのバス1本</h3>
+        <p class="sister-from"><strong>建物のすぐ前「ソンソク教会」バス停</strong>（徒歩約2分・140m）で乗り、学校の前で下ります。歩く区間は短めです。</p>
+        <ul class="sister-bus">
+        <li><b>梨花女子大</b><span>6714番 · バス約31分 · 梨花女子大後門で下車 · 徒歩約5分</span></li>
+        <li><b>延世大</b><span>6714番 · バス約31分 · 梨花女子大後門で下車 · 徒歩約10分</span></li>
+        <li><b>西江大</b><span>6716番 · バス約32分 · 広成中・高で下車 · 徒歩約5分</span></li>
+        </ul>
+        <p class="sister-note">※ 平日午前8:30出発の Google マップ経路検索による</p>
+      </div>
+      <div class="sister-card sister-price reveal">
+        <h3>月額利用料の比較</h3>
+        <table class="sister-table">
+          <colgroup><col class="sc-a"><col class="sc-b"><col class="sc-c"></colgroup>
+          <thead><tr><th scope="col">区分</th><th scope="col">新村一帯の同等級相場</th><th scope="col">メガステイ・ファゴクの月額利用料</th></tr></thead>
+          <tbody>
+        <tr><th scope="row">デラックス級</th><td data-label="新村一帯の同等級相場">90万ウォン台</td><td data-label="メガステイ・ファゴクの月額利用料"><b>70万ウォン</b><span class="s-sub">デラックスルーム</span></td></tr>
+        <tr><th scope="row">スイート級</th><td data-label="新村一帯の同等級相場">100万〜110万ウォン台</td><td data-label="メガステイ・ファゴクの月額利用料"><b>75万ウォン</b><span class="s-sub">スイートルーム</span></td></tr>
+        <tr><th scope="row">ハイエンド級</th><td data-label="新村一帯の同等級相場">120万ウォン台</td><td data-label="メガステイ・ファゴクの月額利用料"><b>78万ウォン</b><span class="s-sub">ハイエンドルーム</span></td></tr>
+          </tbody>
+        </table>
+        <p class="sister-note">※「新村一帯の同等級相場」は新村周辺の同等級の部屋の一般的な相場であり、ソウルホームの利用料金ではありません。メガステイ・ファゴクの月額利用料は2026年12月時点です。</p>
+      </div>
+    </div>
+    <div class="sister-cta reveal">
+      <a class="btn sister-btn" href="https://megastayhg.co.kr/ja/" target="_blank" rel="noopener">メガステイ・ファゴクを見る</a>
     </div>
   </div>
 </section>

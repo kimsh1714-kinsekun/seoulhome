@@ -390,6 +390,42 @@
   @media (min-width:960px){header .brand small{display:none}}
   @media (min-width:960px) and (max-width:1023px){nav.menu{gap:4px;font-size:12.5px}.btn.hdr-cta{padding:0 7px}.lang-switch a{font-size:11px;padding:5px 5px}}
   @media (min-width:1024px) and (max-width:1099px){nav.menu{gap:5px;font-size:13px}.btn.hdr-cta{padding:0 8px}.lang-switch a{font-size:11.5px;padding:6px 5px}}
+  /* 2026-12-26: 자매지점(메가스테이 화곡) 안내 */
+  .sister-lead{max-width:780px}
+  .sister-grid{display:grid;gap:14px;margin-top:28px}
+  .sister-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 22px 20px;box-shadow:var(--shadow)}
+  .sister-card h3{font-size:18px;line-height:1.4;margin-bottom:8px}
+  .sister-from{font-size:14.5px;color:var(--ink-2);margin:0 0 14px}
+  .sister-from b{color:var(--ink)}
+  .sister-bus{list-style:none;display:grid;gap:8px;margin:0}
+  .sister-bus li{display:grid;grid-template-columns:104px 1fr;gap:10px;align-items:baseline;padding:10px 12px;border-radius:12px;background:var(--bg);border:1px solid var(--line);font-size:14px;color:var(--ink-2);line-height:1.5}
+  .sister-bus li b{font-size:14.5px;color:var(--ink)}
+  .sister-note{font-size:12.5px;color:var(--ink-3);line-height:1.55;margin-top:12px}
+  .sister-table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:6px;font-size:14px}
+  .sister-table .sc-a{width:23%}.sister-table .sc-b{width:34%}.sister-table .sc-c{width:43%}
+  .sister-table th,.sister-table td{padding:11px 8px;text-align:left;vertical-align:middle;border-top:1px solid var(--line);overflow-wrap:anywhere;word-break:normal}
+  .sister-table thead th{border-top:0;padding-top:4px;font-size:12.5px;font-weight:700;color:var(--ink-3);line-height:1.4}
+  .sister-table tbody th{font-weight:700;color:var(--ink)}
+  .sister-table td b{display:block;font-size:15px;color:var(--ink)}
+  .sister-table .s-sub{display:block;font-size:12px;color:var(--ink-3);margin-top:1px}
+  .sister-cta{margin-top:22px}
+  .sister-btn{background:var(--accent);color:#fff;white-space:normal;text-align:center}
+  .sister-btn:hover{background:var(--wood-d)}
+  @media (min-width:860px){.sister-grid{grid-template-columns:1fr 1.18fr;gap:18px;align-items:stretch}}
+  @media (max-width:640px){
+    .sister-card{padding:18px 16px 16px;border-radius:16px}
+    .sister-bus li{grid-template-columns:78px 1fr;gap:8px;padding:9px 10px;font-size:13px}
+    .sister-bus li b{font-size:13.5px}
+    .sister-table,.sister-table tbody,.sister-table tr,.sister-table th,.sister-table td{display:block;width:auto}
+    .sister-table colgroup,.sister-table thead{display:none}
+    .sister-table tr{border-top:1px solid var(--line);padding:11px 0}
+    .sister-table tr:first-child{border-top:0;padding-top:2px}
+    .sister-table tbody th{padding:0 0 5px;border:0;font-size:15px}
+    .sister-table td{border:0;padding:2px 0;font-size:13.5px}
+    .sister-table td::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:700;color:var(--ink-3);line-height:1.4}
+    .sister-table td b{display:inline;font-size:14.5px}
+    .sister-table .s-sub{display:inline;margin-left:4px}
+  }
 </style>
 </head>
 <body>
@@ -518,6 +554,42 @@
         <span data-i18n="cf_1">4층 공용 주방</span><span data-i18n="cf_2">드럼세탁기 · 건조기 무료</span><span data-i18n="cf_3">밥 · 라면</span><span data-i18n="cf_4">계란 무료 제공</span><span data-i18n="cf_5">원두커피</span><span data-i18n="cf_6">정수기 · 공용냉장고</span><span data-i18n="cf_7">24시간 CCTV</span><span data-i18n="cf_8">층 입구 · 객실 이중 도어락</span>
       </div>
       <p class="photo-note" data-i18n="common_note">※ 공용 주방은 4층에 있어요. 5층에는 따로 주방이 없어 4층 주방을 이용합니다.</p>
+    </div>
+  </section>
+
+  <section id="sister">
+    <div class="wrap">
+      <span class="eyebrow">Sister branch · Hwagok</span>
+      <h2>신촌 만실·예산이 부담되신다면,<br>같은 운영자의 자매지점 — 메가스테이 화곡</h2>
+      <p class="lead sister-lead">서울의집과 같은 운영자가 운영하는 자매지점 <strong>메가스테이 화곡</strong>을 소개합니다. 서울 강서구 곰달래로 236, 2층(화곡동)에 있고, 건물 바로 앞 정류장에서 <strong>환승 없이 버스 한 번</strong>으로 신촌 대학가까지 갑니다.</p>
+      <div class="sister-grid">
+        <div class="sister-card reveal">
+          <h3>환승 없이 버스 한 번</h3>
+          <p class="sister-from"><strong>건물 바로 앞 성석교회 정류장</strong>(도보 약 2분 · 140m)에서 타고, 학교 앞에서 내려 걷는 구간이 짧습니다.</p>
+          <ul class="sister-bus">
+          <li><b>이화여대</b><span>6714번 · 버스 약 31분 · 이대후문 하차 · 도보 약 5분</span></li>
+          <li><b>연세대</b><span>6714번 · 버스 약 31분 · 이대후문 하차 · 도보 약 10분</span></li>
+          <li><b>서강대</b><span>6716번 · 버스 약 32분 · 광성중고 하차 · 도보 약 5분</span></li>
+          </ul>
+          <p class="sister-note">※ 평일 오전 8:30 출발 기준 · Google Maps 길찾기</p>
+        </div>
+        <div class="sister-card sister-price reveal">
+          <h3>월 이용료 비교</h3>
+          <table class="sister-table">
+            <colgroup><col class="sc-a"><col class="sc-b"><col class="sc-c"></colgroup>
+            <thead><tr><th scope="col">구분</th><th scope="col">신촌 일대 동급 시세</th><th scope="col">메가스테이 화곡 월 이용료</th></tr></thead>
+            <tbody>
+          <tr><th scope="row">디럭스급</th><td data-label="신촌 일대 동급 시세">90만 원대</td><td data-label="메가스테이 화곡 월 이용료"><b>70만 원</b><span class="s-sub">디럭스룸</span></td></tr>
+          <tr><th scope="row">스위트급</th><td data-label="신촌 일대 동급 시세">100만~110만 원대</td><td data-label="메가스테이 화곡 월 이용료"><b>75만 원</b><span class="s-sub">스위트룸</span></td></tr>
+          <tr><th scope="row">하이엔드급</th><td data-label="신촌 일대 동급 시세">120만 원대</td><td data-label="메가스테이 화곡 월 이용료"><b>78만 원</b><span class="s-sub">하이엔드룸</span></td></tr>
+            </tbody>
+          </table>
+          <p class="sister-note">※ ‘신촌 일대 동급 시세’는 신촌 주변 같은 등급 방의 일반 시세를 참고한 값으로, 서울의집 이용 요금이 아닙니다. 메가스테이 화곡 월 이용료는 2026년 12월 기준입니다.</p>
+        </div>
+      </div>
+      <div class="sister-cta reveal">
+        <a class="btn sister-btn" href="https://megastayhg.co.kr/" target="_blank" rel="noopener">메가스테이 화곡 보기</a>
+      </div>
     </div>
   </section>
 
