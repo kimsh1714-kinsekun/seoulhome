@@ -119,6 +119,7 @@ nav.langs a[aria-current]{background:var(--accent);color:#fff;border-color:var(-
 .facts>div:first-child{border-top:0}
 .facts dt{font-weight:700;color:var(--ink-3);font-size:12.5px;letter-spacing:.02em;padding-top:2px}
 .facts dd{color:var(--ink)}
+.ko{word-break:keep-all;white-space:nowrap}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:24px}
 .card{background:var(--paper);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
 .card>img{width:100%;aspect-ratio:4/3;object-fit:cover}
@@ -181,7 +182,7 @@ footer .foot-langs a[aria-current]{color:#fff;background:var(--accent);border-co
       <span class="bn"><b>SEOUL-HOME</b><small>SEOUL-HOME 新村店</small></span>
     </a>
     <nav class="nav" aria-label="页面栏目"><a href="#rooms">房型</a><a href="#amenities">房间配置</a><a href="#common">公共空间</a><a href="#location">位置与周边</a><a href="#faq">常见问题</a></nav>
-    <nav class="langs" aria-label="Language"><a href="../" hreflang="ko" lang="ko">한국어</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../zh/" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a></nav>
+    <nav class="langs" aria-label="Language"><a href="../" hreflang="ko" lang="ko"><span class="ko" lang="ko">한국어</span></a><a href="../en/" hreflang="en" lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../zh/" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a></nav>
   </div>
 </header>
 
@@ -204,7 +205,7 @@ footer .foot-langs a[aria-current]{color:#fff;background:var(--accent);border-co
   <div class="wrap">
     <span class="eyebrow">关于 SEOUL-HOME</span>
     <h2>新村的女性专用考试院</h2>
-    <p class="lead" style="margin-top:8px">SEOUL-HOME（서울의집，首尔之家）位于首尔特别市西大门区Myeongmul-gil 63的4~5层（昌川洞2-80，名伦真砂排骨楼上），是女性专用的考试院（고시원）。不是酒店或民宿，而是韩国的单间型居住设施。4~5层仅限入住者使用，限制外来人员（尤其是男性）进入和留宿。</p><p class="lead" style="margin-top:8px">共有19间客房，分S、M、L、XL四种类型。S房和M房约3坪（约9.9㎡），L房约3.5坪（约11.6㎡），XL房约4坪（约13.2㎡）。每间都有独立卫浴和朝外的大型双层玻璃窗，也有带两扇窗的房间。</p><p class="lead" style="margin-top:8px">基本合约期为2个月起，1个月及按周住宿请单独咨询。押金30万~50万韩元，退住清洁费5万韩元。管理费条件请咨询。外国人也可入住，我们可以用英语沟通。</p>
+    <p class="lead" style="margin-top:8px">SEOUL-HOME（<span class="ko" lang="ko">서울의집</span>，首尔之家）位于首尔特别市西大门区Myeongmul-gil 63的4~5层（昌川洞2-80，名伦真砂排骨楼上），是女性专用的考试院（<span class="ko" lang="ko">고시원</span>）。不是酒店或民宿，而是韩国的单间型居住设施。4~5层仅限入住者使用，限制外来人员（尤其是男性）进入和留宿。</p><p class="lead" style="margin-top:8px">共有19间客房，分S、M、L、XL四种类型。S房和M房约3坪（约9.9㎡），L房约3.5坪（约11.6㎡），XL房约4坪（约13.2㎡）。每间都有独立卫浴和朝外的大型双层玻璃窗，也有带两扇窗的房间。</p><p class="lead" style="margin-top:8px">基本合约期为2个月起，1个月及按周住宿请单独咨询。押金30万~50万韩元，退住清洁费5万韩元。管理费条件请咨询。外国人也可入住，我们可以用英语沟通。</p>
     <dl class="facts">
       <div><dt>类型</dt><dd>女性专用考试院（韩国单间型居住设施）— 不是酒店或民宿</dd></div><div><dt>地址</dt><dd>首尔特别市西大门区Myeongmul-gil 63 4~5层（昌川洞2-80）</dd></div><div><dt>步行</dt><dd>延世大学3分钟 · 梨花女子大学5分钟 · 西江大学10分钟</dd></div><div><dt>客房</dt><dd>19间，S / M / L / XL 四种类型（约3~4坪）</dd></div><div><dt>合约</dt><dd>2个月起 · 1个月及按周请单独咨询</dd></div><div><dt>押金</dt><dd>30万~50万韩元 · 退住清洁费5万韩元</dd></div><div><dt>外国人</dt><dd>可入住 · 可用英语沟通</dd></div><div><dt>电梯 / 停车</dt><dd>无</dd></div>
     </dl>
@@ -337,10 +338,10 @@ footer .foot-langs a[aria-current]{color:#fff;background:var(--accent);border-co
   <div class="wrap">
     <div class="fbrand"><img src="../assets/logo.png" width="40" height="40" alt="SEOUL-HOME 新村店 主页"><b>SEOUL-HOME</b></div>
     <p>首尔特别市西大门区Myeongmul-gil 63 4~5层（昌川洞2-80）</p>
-    <p>代表 郑智妍（정지연）· 营业执照号 660-12-02161</p>
+    <p>代表 郑智妍（<span class="ko" lang="ko">정지연</span>）· 营业执照号 660-12-02161</p>
     <p>电话 070-8098-3061</p>
     <nav class="sns" aria-label="Official channels"><a href="https://talk.naver.com/ct/w4etvc" target="_blank" rel="noopener">Naver TalkTalk</a><a href="https://m.booking.naver.com/booking/6/bizes/1078736/items/5645883" target="_blank" rel="noopener">Naver Booking</a><a href="https://pf.kakao.com/_NErxhG" target="_blank" rel="noopener">KakaoTalk</a><a href="https://open.kakao.com/o/saiYlNZg" target="_blank" rel="noopener">KakaoTalk Open Chat</a><a href="https://blog.naver.com/wjdwldus20" target="_blank" rel="noopener">Naver Blog</a><a href="https://www.instagram.com/seoulhome20" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/821063456863" target="_blank" rel="noopener">WhatsApp</a><a href="https://naver.me/xn6d3Qj9" target="_blank" rel="noopener">Naver Place</a><a href="https://gobang.kr/place/9496" target="_blank" rel="noopener">Gobang</a></nav>
-    <nav class="foot-langs" aria-label="Language"><a href="../" hreflang="ko" lang="ko">한국어</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../zh/" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a></nav>
+    <nav class="foot-langs" aria-label="Language"><a href="../" hreflang="ko" lang="ko"><span class="ko" lang="ko">한국어</span></a><a href="../en/" hreflang="en" lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../zh/" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a></nav>
     <p style="margin-top:16px">© 2026 Seoul-Home, women-only goshiwon in Sinchon. All rights reserved.</p>
   </div>
 </footer>
