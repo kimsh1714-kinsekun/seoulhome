@@ -1,9 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://seoulhome.co.kr/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://seoulhome.co.kr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoulhome.co.kr/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://seoulhome.co.kr/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://seoulhome.co.kr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoulhome.co.kr/"/>
+  </url>
+  <url>
+    <loc>https://seoulhome.co.kr/en/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://seoulhome.co.kr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoulhome.co.kr/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://seoulhome.co.kr/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://seoulhome.co.kr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoulhome.co.kr/"/>
+  </url>
+  <url>
+    <loc>https://seoulhome.co.kr/ja/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://seoulhome.co.kr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoulhome.co.kr/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://seoulhome.co.kr/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://seoulhome.co.kr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoulhome.co.kr/"/>
+  </url>
+  <url>
+    <loc>https://seoulhome.co.kr/zh/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://seoulhome.co.kr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoulhome.co.kr/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://seoulhome.co.kr/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://seoulhome.co.kr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoulhome.co.kr/"/>
   </url>
 </urlset>
